@@ -1,0 +1,14 @@
+short	species	role	entry	S1	S2	S3	P
+E_faecium	Enterococcus faecium	target	E. faecium	1000	100	10	0
+S_aureus	Staphylococcus aureus	target	S. aureus	1000	100	10	0
+K_pneumoniae	Klebsiella pneumoniae	target	K. pneumoniae	100	10	1000	0
+A_baumannii	Acinetobacter baumannii	target	A. baumannii	100	10	1000	0
+P_aeruginosa	Pseudomonas aeruginosa	target	P. aeruginosa	10	1000	100	0
+E_hormaechei	Enterobacter hormaechei	target	Enterobacter	4	334	34	0
+E_cloacae	Enterobacter cloacae	target	Enterobacter	3	333	33	0
+E_kobei	Enterobacter kobei	target	Enterobacter	3	333	33	0
+E_faecalis	Enterococcus faecalis	near_neighbor	E. faecium	1000	1000	1000	300
+S_epidermidis	Staphylococcus epidermidis	near_neighbor	S. aureus	1000	1000	1000	0
+E_coli	Escherichia coli	near_neighbor	Enterobacter	1000	1000	1000	0
+B_difficilis	Bacteroides difficilis	background	-	47390	47390	47390	0
+F_prausnitzii	Faecalibacterium prausnitzii	background	-	47390	47390	47390	0

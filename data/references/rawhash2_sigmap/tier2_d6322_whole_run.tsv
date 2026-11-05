@@ -1,0 +1,48 @@
+species	target	source	accession	organism	assembly_level	contigs	bp	md5
+Acinetobacter_baumannii	A. baumannii	RefSeq	GCF_009035845.1	Acinetobacter baumannii	Complete Genome	3	3999136	d059adf86e6950d15412522ab12268ca
+Aspergillus_fumigatus	A. fumigatus	RefSeq	GCF_000002655.1	Aspergillus fumigatus Af293	Chromosome	8	29384958	9ca94102ca5073223af8b396d90988f8
+Bordetella_pertussis	B. pertussis	RefSeq	GCF_004008975.1	Bordetella pertussis	Complete Genome	1	4088701	dd0b8a50a91113da71eaed90e209a621
+Campylobacter_jejuni	C. jejuni	RefSeq	GCF_000009085.1	Campylobacter jejuni subsp. jejuni NCTC 11168 = ATCC 700819	Complete Genome	1	1641481	fb27daf07a3f2106d71e4a46ce7f266a
+Candida_albicans	C. albicans	RefSeq	GCF_000182965.3	Candida albicans SC5314	Chromosome	8	14282666	2e845980c5c7762041dc605241cb575f
+Candidozyma_auris	C. auris	RefSeq	GCF_003013715.1	Candidozyma auris	Complete Genome	7	12249773	7c790b60eea8e18bf01b515475ce0fce
+Clostridioides_difficile	C. difficile	RefSeq	GCF_018885085.1	Clostridioides difficile	Complete Genome	2	4095894	f7914828059cddfc7f135d7c10a6f1c6
+Cryptococcus_neoformans	C. neoformans	RefSeq	GCF_000149245.1	Cryptococcus neoformans H99	Chromosome	15	18916112	9cc74e8150c6a065fa86ccab0d03251e
+Enterobacter_asburiae	Enterobacter	RefSeq	GCF_007035805.1	Enterobacter asburiae	Complete Genome	2	4768325	81f901dfbec5cea0cf56e4930e15c7c3
+Enterobacter_bugandensis	Enterobacter	RefSeq	GCF_900324475.1	Enterobacter bugandensis	Complete Genome	1	4717613	20aee86834f2c9f80282ade05f0d6979
+Enterobacter_cancerogenus	Enterobacter	RefSeq	GCF_019047785.1	Enterobacter cancerogenus	Complete Genome	1	4821734	69f2bf12da16e0697af78510a4f86394
+Enterobacter_chengduensis	Enterobacter	RefSeq	GCF_001984825.2	Enterobacter chengduensis	Complete Genome	2	5218125	b269abbb4da804be97aa25abc231348b
+Enterobacter_chuandaensis	Enterobacter	RefSeq	GCF_039718975.1	Enterobacter chuandaensis	Complete Genome	2	4919140	e76c74a47e16b8c7decb8bce9e0a244b
+Enterobacter_cloacae	Enterobacter	RefSeq	GCF_905331265.2	Enterobacter cloacae	Complete Genome	3	5023439	82a6a1869606e5088cdc9141093d7fb1
+Enterobacter_dykesii	Enterobacter	RefSeq	GCF_008364625.2	Enterobacter dykesii	Complete Genome	1	4554876	a2d7f9a8570f1f58e8bc74baa120cbe0
+Enterobacter_hormaechei	Enterobacter	RefSeq	GCF_019048245.1	Enterobacter hormaechei	Complete Genome	3	4915930	eaecc724d8a881433772d8c20d0d3113
+Enterobacter_huaxiensis	Enterobacter	RefSeq	GCF_003594935.2	Enterobacter huaxiensis	Complete Genome	2	5037746	7dd1ae4c9e761b481de7cffc9a7dbf07
+Enterobacter_intestinihominis	Enterobacter	RefSeq	GCF_048568405.1	Enterobacter intestinihominis	Complete Genome	3	4975703	642b1a96764410569959612e39f18ee1
+Enterobacter_kobei	Enterobacter	RefSeq	GCF_023023125.1	Enterobacter kobei	Complete Genome	2	4780485	56b03cde7102233d605f0f9104719ede
+Enterobacter_ludwigii	Enterobacter	RefSeq	GCF_001750725.1	Enterobacter ludwigii	Complete Genome	2	4952770	0a8b7c79169339315775bf3502e6d17d
+Enterobacter_mori	Enterobacter	RefSeq	GCF_022014715.1	Enterobacter mori	Complete Genome	2	4844012	7d110e8274896fc8c76bd59365eb09bc
+Enterobacter_oligotrophicus	Enterobacter	RefSeq	GCF_009176645.1	Enterobacter oligotrophicus	Complete Genome	1	4476585	74566edf48d4f3dba4ae458a49f0fb63
+Enterobacter_pasteurii	Enterobacter	RefSeq	GCF_014930725.1	Enterobacter pasteurii	Contig	48	4730052	e5cdada6014cfa0eb24d07a3d08405cd
+Enterobacter_pseudoroggenkampii	Enterobacter	RefSeq	GCF_030406165.1	Enterobacter pseudoroggenkampii	Complete Genome	1	4730290	7a2c1fce813dfa6c5eedcbd773868b35
+Enterobacter_quasihormaechei	Enterobacter	RefSeq	GCF_004331385.1	Enterobacter quasihormaechei	Contig	51	4556005	dadf4f724790d2e5bf77d5b224421044
+Enterobacter_quasiroggenkampii	Enterobacter	RefSeq	GCF_043972695.1	Enterobacter quasiroggenkampii	Complete Genome	1	4726897	e0540f496d4b18cfd1ab5d274b9121ec
+Enterobacter_roggenkampii	Enterobacter	RefSeq	GCF_001729805.1	Enterobacter roggenkampii	Complete Genome	2	4899997	e1fb65cb0531d9aa0c28a86682ff2a9b
+Enterobacter_rongchengensis	Enterobacter	RefSeq	GCF_034008275.1	Enterobacter rongchengensis	Contig	89	4952144	194c6a15d52c2e65c789e5159ff18ca7
+Enterobacter_sichuanensis	Enterobacter	RefSeq	GCF_009036245.1	Enterobacter sichuanensis	Complete Genome	1	4711389	554696aff97be999daf52dce4f8de604
+Enterobacter_soli	Enterobacter	RefSeq	GCF_000224675.1	Enterobacter soli	Complete Genome	3	5012132	638d03e6bc5061471a8536c6cf8b56c2
+Enterobacter_vonholyi	Enterobacter	RefSeq	GCF_040834095.1	Enterobacter vonholyi	Complete Genome	2	4468255	089204173511d98387376ab565661830
+Enterobacter_wuhouensis	Enterobacter	RefSeq	GCF_035835995.1	Enterobacter wuhouensis	Complete Genome	1	4821649	280c35df0d2b33a11a1e2806eb168eec
+Enterococcus_faecalis	E. faecalis	Zymo D6322	Zymo D6322	Enterococcus faecalis	reads' own genome	1	2845392	a664914fab7eaba77636773a483fb877
+Enterococcus_faecium	E. faecium	RefSeq	GCF_009734005.1	Enterococcus faecium	Complete Genome	2	2919198	9aa7701f569ab1bb57a921a968b6b19f
+Escherichia_coli	E. coli	Zymo D6322	Zymo D6322	Escherichia coli	reads' own genome	2	4875441	c4331940c769a5754414e3a6301d86d9
+Haemophilus_influenzae	H. influenzae	RefSeq	GCF_020736045.1	Haemophilus influenzae	Complete Genome	1	1890662	e06ade7321eaad74ddbfc8969f0ece71
+Klebsiella_pneumoniae	K. pneumoniae	RefSeq	GCF_000240185.1	Klebsiella pneumoniae subsp. pneumoniae HS11286	Complete Genome	7	5682322	9f1efc7218b76dbe0d128337d7726ee4
+Listeria_monocytogenes	L. monocytogenes	Zymo D6322	Zymo D6322	Listeria monocytogenes	reads' own genome	1	2992342	50304d20e70a4c3dd023359be1575ece
+Mycobacterium_tuberculosis	M. tuberculosis	RefSeq	GCF_000195955.2	Mycobacterium tuberculosis H37Rv	Complete Genome	1	4411532	3d76fa9f280e185535f281b847177638
+Mycoplasmoides_genitalium	M. genitalium	RefSeq	GCF_040556925.1	Mycoplasmoides genitalium	Complete Genome	1	580076	f1bd1d581f4d66f8b5de4f3b11fc2cea
+Neisseria_gonorrhoeae	N. gonorrhoeae	RefSeq	GCF_013030075.1	Neisseria gonorrhoeae	Complete Genome	2	2171755	bb5924106943da27f0f6f79b9413d13e
+Pseudomonas_aeruginosa	P. aeruginosa	Zymo D6322	Zymo D6322	Pseudomonas aeruginosa	reads' own genome	1	6792330	d4f4d385e14f8de928284207ec2c8f78
+Salmonella_enterica	S. enterica	Zymo D6322	Zymo D6322	Salmonella enterica	reads' own genome	1	4759746	de3e6d8ca6944718eb454c53898675a3
+Staphylococcus_aureus	S. aureus	Zymo D6322	Zymo D6322	Staphylococcus aureus	reads' own genome	4	2730326	a0102ec6351c25b4389ec1cfa4cfaa60
+Streptococcus_agalactiae	S. agalactiae	RefSeq	GCF_949788565.1	Streptococcus agalactiae	Complete Genome	2	2015582	701c6961fd1a1ce833c5de1f7d17c753
+Streptococcus_pneumoniae	S. pneumoniae	RefSeq	GCF_001457635.1	Streptococcus pneumoniae	Complete Genome	1	2110968	4042b8a5889b900c47a99515cd3fc2c9
+Streptococcus_pyogenes	S. pyogenes	RefSeq	GCF_900475035.1	Streptococcus pyogenes	Complete Genome	1	1746380	a250bdb95e0b3dad7e59f654c801ef34

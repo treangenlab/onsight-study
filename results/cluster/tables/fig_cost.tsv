@@ -1,0 +1,124 @@
+dataset	group	sequencing_h	tool	reads	parts	cpu_h	wall_h	peak_gb	largest_process_gb	cores_keep_pace	gpu_busy_share	dorado_gpu_mem_gb	pipeline_cores	pipeline_peak_gb	dorado_cores	dorado_peak_gb
+tier1_sim_sample1_r9	Simulated R9.4.1	1.415	Dorado	signal	4	26.65	0.85	50.21	12.79	18.831						
+tier1_sim_sample1_r9	Simulated R9.4.1	1.415	Dorado GPU	signal		0.131	0.037	8.79		0.093	0.0258	26.3				
+tier1_sim_sample1_r9	Simulated R9.4.1	1.415	onsight	signal		0.621	0.182	2.48		0.439						
+tier1_sim_sample1_r9	Simulated R9.4.1	1.415	RawHash2	signal		94.009	3.059	12.12		66.418						
+tier1_sim_sample1_r9	Simulated R9.4.1	1.415	Sigmap	signal		201.461	6.987	54.56		142.332						
+tier1_sim_sample1_r9	Simulated R9.4.1	1.415	Kraken2	error_free		0.061	0.046	87.68		0.043						
+tier1_sim_sample1_r9	Simulated R9.4.1	1.415	Kraken2	basecalls		0.056	0.064	87.71		0.039			18.871	137.93	18.831	50.21
+tier1_sim_sample1_r9	Simulated R9.4.1	1.415	Kraken2	gpu_basecalls		0.056	0.064	87.71		0.039	0.0258	26.3	0.132	114.01	0.093	
+tier1_sim_sample1_r9	Simulated R9.4.1	1.415	Centrifuger	error_free		0.403	0.039	69.48		0.285						
+tier1_sim_sample1_r9	Simulated R9.4.1	1.415	Centrifuger	basecalls		0.467	0.042	69.37		0.33			19.161	119.59	18.831	50.21
+tier1_sim_sample1_r9	Simulated R9.4.1	1.415	Centrifuger	gpu_basecalls		0.467	0.042	69.37		0.33	0.0258	26.3	0.422	95.67	0.093	
+tier1_sim_sample1_r9	Simulated R9.4.1	1.415	sylph	error_free		0.05	0.008	8.73		0.035						
+tier1_sim_sample1_r9	Simulated R9.4.1	1.415	sylph	basecalls		0.044	0.007	8.81		0.031			18.863	59.02	18.831	50.21
+tier1_sim_sample1_r9	Simulated R9.4.1	1.415	sylph	gpu_basecalls		0.044	0.007	8.81		0.031	0.0258	26.3	0.124	35.11	0.093	
+tier1_sim_sample2_r9	Simulated R9.4.1	1.449	Dorado	signal	4	26.28	0.83	49.97	12.82	18.133						
+tier1_sim_sample2_r9	Simulated R9.4.1	1.449	Dorado GPU	signal		0.12	0.035	9.76		0.083	0.0242	31.05				
+tier1_sim_sample2_r9	Simulated R9.4.1	1.449	onsight	signal		0.629	0.177	2.31		0.434						
+tier1_sim_sample2_r9	Simulated R9.4.1	1.449	RawHash2	signal		94.388	3.074	11.83		65.133						
+tier1_sim_sample2_r9	Simulated R9.4.1	1.449	Sigmap	signal		200.2	6.751	54.48		138.15						
+tier1_sim_sample2_r9	Simulated R9.4.1	1.449	Kraken2	error_free		0.06	0.057	87.65		0.041						
+tier1_sim_sample2_r9	Simulated R9.4.1	1.449	Kraken2	basecalls		0.056	0.053	87.71		0.038			18.171	137.68	18.133	49.97
+tier1_sim_sample2_r9	Simulated R9.4.1	1.449	Kraken2	gpu_basecalls		0.056	0.053	87.71		0.038	0.0242	31.05	0.121	118.76	0.083	
+tier1_sim_sample2_r9	Simulated R9.4.1	1.449	Centrifuger	error_free		0.386	0.054	69.48		0.266						
+tier1_sim_sample2_r9	Simulated R9.4.1	1.449	Centrifuger	basecalls		0.431	0.045	69.38		0.298			18.431	119.35	18.133	49.97
+tier1_sim_sample2_r9	Simulated R9.4.1	1.449	Centrifuger	gpu_basecalls		0.431	0.045	69.38		0.298	0.0242	31.05	0.381	100.43	0.083	
+tier1_sim_sample2_r9	Simulated R9.4.1	1.449	sylph	error_free		0.052	0.009	8.74		0.036						
+tier1_sim_sample2_r9	Simulated R9.4.1	1.449	sylph	basecalls		0.039	0.007	8.8		0.027			18.16	58.78	18.133	49.97
+tier1_sim_sample2_r9	Simulated R9.4.1	1.449	sylph	gpu_basecalls		0.039	0.007	8.8		0.027	0.0242	31.05	0.11	39.85	0.083	
+tier1_sim_sample3_r9	Simulated R9.4.1	1.482	Dorado	signal	4	26.74	0.85	50.39	13.22	18.048						
+tier1_sim_sample3_r9	Simulated R9.4.1	1.482	Dorado GPU	signal		0.159	0.036	10.49		0.107	0.0243	30.92				
+tier1_sim_sample3_r9	Simulated R9.4.1	1.482	onsight	signal		0.671	0.19	2.37		0.453						
+tier1_sim_sample3_r9	Simulated R9.4.1	1.482	RawHash2	signal		92.159	2.998	12.05		62.194						
+tier1_sim_sample3_r9	Simulated R9.4.1	1.482	Sigmap	signal		199.633	6.697	54.59		134.723						
+tier1_sim_sample3_r9	Simulated R9.4.1	1.482	Kraken2	error_free		0.058	0.051	87.69		0.039						
+tier1_sim_sample3_r9	Simulated R9.4.1	1.482	Kraken2	basecalls		0.055	0.053	87.7		0.037			18.085	138.08	18.048	50.39
+tier1_sim_sample3_r9	Simulated R9.4.1	1.482	Kraken2	gpu_basecalls		0.055	0.053	87.7		0.037	0.0243	30.92	0.144	118.62	0.107	
+tier1_sim_sample3_r9	Simulated R9.4.1	1.482	Centrifuger	error_free		0.363	0.03	69.48		0.245						
+tier1_sim_sample3_r9	Simulated R9.4.1	1.482	Centrifuger	basecalls		0.389	0.042	69.38		0.262			18.31	119.77	18.048	50.39
+tier1_sim_sample3_r9	Simulated R9.4.1	1.482	Centrifuger	gpu_basecalls		0.389	0.042	69.38		0.262	0.0243	30.92	0.369	100.3	0.107	
+tier1_sim_sample3_r9	Simulated R9.4.1	1.482	sylph	error_free		0.069	0.009	8.73		0.046						
+tier1_sim_sample3_r9	Simulated R9.4.1	1.482	sylph	basecalls		0.048	0.007	8.81		0.032			18.08	59.19	18.048	50.39
+tier1_sim_sample3_r9	Simulated R9.4.1	1.482	sylph	gpu_basecalls		0.048	0.007	8.81		0.032	0.0243	30.92	0.14	39.73	0.107	
+tier1_sim_sample1_r10	Simulated R10.4.1	1.654	Dorado	signal	4	25.31	0.8	38.1	9.86	15.307						
+tier1_sim_sample1_r10	Simulated R10.4.1	1.654	Dorado GPU	signal		0.101	0.034	12.3		0.061	0.0206	14.99				
+tier1_sim_sample1_r10	Simulated R10.4.1	1.654	onsight	signal		1.533	0.423	2.25		0.927						
+tier1_sim_sample1_r10	Simulated R10.4.1	1.654	RawHash2	signal		122.072	3.974	13.51		73.822						
+tier1_sim_sample1_r10	Simulated R10.4.1	1.654	Kraken2	error_free		0.058	0.062	87.67		0.035						
+tier1_sim_sample1_r10	Simulated R10.4.1	1.654	Kraken2	basecalls		0.055	0.049	87.69		0.033			15.341	125.79	15.307	38.1
+tier1_sim_sample1_r10	Simulated R10.4.1	1.654	Kraken2	gpu_basecalls		0.055	0.049	87.69		0.033	0.0206	14.99	0.094	102.68	0.061	
+tier1_sim_sample1_r10	Simulated R10.4.1	1.654	Centrifuger	error_free		0.367	0.033	69.48		0.222						
+tier1_sim_sample1_r10	Simulated R10.4.1	1.654	Centrifuger	basecalls		0.341	0.042	69.39		0.206			15.514	107.49	15.307	38.1
+tier1_sim_sample1_r10	Simulated R10.4.1	1.654	Centrifuger	gpu_basecalls		0.341	0.042	69.39		0.206	0.0206	14.99	0.268	84.38	0.061	
+tier1_sim_sample1_r10	Simulated R10.4.1	1.654	sylph	error_free		0.048	0.008	8.73		0.029						
+tier1_sim_sample1_r10	Simulated R10.4.1	1.654	sylph	basecalls		0.038	0.007	8.71		0.023			15.331	46.81	15.307	38.1
+tier1_sim_sample1_r10	Simulated R10.4.1	1.654	sylph	gpu_basecalls		0.038	0.007	8.71		0.023	0.0206	14.99	0.084	23.7	0.061	
+tier1_sim_sample2_r10	Simulated R10.4.1	1.623	Dorado	signal	4	24.52	0.78	37.94	9.76	15.107						
+tier1_sim_sample2_r10	Simulated R10.4.1	1.623	Dorado GPU	signal		0.091	0.033	12.52		0.056	0.0202	8.78				
+tier1_sim_sample2_r10	Simulated R10.4.1	1.623	onsight	signal		1.586	0.441	2.13		0.977						
+tier1_sim_sample2_r10	Simulated R10.4.1	1.623	RawHash2	signal		118.134	3.849	13.83		72.793						
+tier1_sim_sample2_r10	Simulated R10.4.1	1.623	Kraken2	error_free		0.058	0.079	87.71		0.036						
+tier1_sim_sample2_r10	Simulated R10.4.1	1.623	Kraken2	basecalls		0.054	0.047	87.68		0.033			15.14	125.62	15.107	37.94
+tier1_sim_sample2_r10	Simulated R10.4.1	1.623	Kraken2	gpu_basecalls		0.054	0.047	87.68		0.033	0.0202	8.78	0.09	96.46	0.056	
+tier1_sim_sample2_r10	Simulated R10.4.1	1.623	Centrifuger	error_free		0.379	0.035	69.48		0.233						
+tier1_sim_sample2_r10	Simulated R10.4.1	1.623	Centrifuger	basecalls		0.345	0.041	69.39		0.213			15.32	107.33	15.107	37.94
+tier1_sim_sample2_r10	Simulated R10.4.1	1.623	Centrifuger	gpu_basecalls		0.345	0.041	69.39		0.213	0.0202	8.78	0.269	78.17	0.056	
+tier1_sim_sample2_r10	Simulated R10.4.1	1.623	sylph	error_free		0.053	0.008	8.73		0.032						
+tier1_sim_sample2_r10	Simulated R10.4.1	1.623	sylph	basecalls		0.034	0.006	8.8		0.021			15.127	46.75	15.107	37.94
+tier1_sim_sample2_r10	Simulated R10.4.1	1.623	sylph	gpu_basecalls		0.034	0.006	8.8		0.021	0.0202	8.78	0.077	17.58	0.056	
+tier1_sim_sample3_r10	Simulated R10.4.1	1.613	Dorado	signal	4	23.12	0.74	38.19	9.85	14.336						
+tier1_sim_sample3_r10	Simulated R10.4.1	1.613	Dorado GPU	signal		0.086	0.032	14.05		0.054	0.0199	26.87				
+tier1_sim_sample3_r10	Simulated R10.4.1	1.613	onsight	signal		1.631	0.461	2.09		1.011						
+tier1_sim_sample3_r10	Simulated R10.4.1	1.613	RawHash2	signal		120.583	3.927	13.87		74.764						
+tier1_sim_sample3_r10	Simulated R10.4.1	1.613	Kraken2	error_free		0.059	0.092	87.65		0.036						
+tier1_sim_sample3_r10	Simulated R10.4.1	1.613	Kraken2	basecalls		0.054	0.052	87.71		0.034			14.37	125.9	14.336	38.19
+tier1_sim_sample3_r10	Simulated R10.4.1	1.613	Kraken2	gpu_basecalls		0.054	0.052	87.71		0.034	0.0199	26.87	0.087	114.58	0.054	
+tier1_sim_sample3_r10	Simulated R10.4.1	1.613	Centrifuger	error_free		0.372	0.059	69.48		0.231						
+tier1_sim_sample3_r10	Simulated R10.4.1	1.613	Centrifuger	basecalls		0.339	0.037	69.39		0.21			14.546	107.58	14.336	38.19
+tier1_sim_sample3_r10	Simulated R10.4.1	1.613	Centrifuger	gpu_basecalls		0.339	0.037	69.39		0.21	0.0199	26.87	0.264	96.26	0.054	
+tier1_sim_sample3_r10	Simulated R10.4.1	1.613	sylph	error_free		0.065	0.007	8.73		0.041						
+tier1_sim_sample3_r10	Simulated R10.4.1	1.613	sylph	basecalls		0.043	0.007	8.8		0.027			14.363	46.99	14.336	38.19
+tier1_sim_sample3_r10	Simulated R10.4.1	1.613	sylph	gpu_basecalls		0.043	0.007	8.8		0.027	0.0199	26.87	0.08	35.67	0.054	
+tier3_d6331_control_run	D6331	0.994	Dorado	signal	4	14.54	0.46	45.52	11.99	14.632						
+tier3_d6331_control_run	D6331	0.994	Dorado GPU	signal		0.095	0.023	5.37		0.096	0.0232	12.86				
+tier3_d6331_control_run	D6331	0.994	onsight	signal		0.288	0.088	2.36		0.29						
+tier3_d6331_control_run	D6331	0.994	RawHash2	signal		29.898	0.978	10.11		30.079						
+tier3_d6331_control_run	D6331	0.994	Sigmap	signal		39.968	1.506	40.58		40.209						
+tier3_d6331_control_run	D6331	0.994	Kraken2	source		0.037	0.044	87.42		0.037						
+tier3_d6331_control_run	D6331	0.994	Kraken2	basecalls		0.042	0.049	87.45		0.042			14.675	132.97	14.632	45.52
+tier3_d6331_control_run	D6331	0.994	Kraken2	gpu_basecalls		0.042	0.049	87.45		0.042	0.0232	12.86	0.138	100.31	0.096	
+tier3_d6331_control_run	D6331	0.994	Centrifuger	source		0.329	0.038	68.49		0.331						
+tier3_d6331_control_run	D6331	0.994	Centrifuger	basecalls		0.326	0.037	68.45		0.328			14.96	113.97	14.632	45.52
+tier3_d6331_control_run	D6331	0.994	Centrifuger	gpu_basecalls		0.326	0.037	68.45		0.328	0.0232	12.86	0.424	81.31	0.096	
+tier3_d6331_control_run	D6331	0.994	sylph	source		0.012	0.008	8.68		0.012						
+tier3_d6331_control_run	D6331	0.994	sylph	basecalls		0.013	0.008	8.68		0.013			14.645	54.21	14.632	45.52
+tier3_d6331_control_run	D6331	0.994	sylph	gpu_basecalls		0.013	0.008	8.68		0.013	0.0232	12.86	0.109	21.54	0.096	
+tier2_d6322_whole_run	D6322	48.0	Dorado	signal	16	401.59	13.06	76.25	19.37	8.367						
+tier2_d6322_whole_run	D6322	48.0	Dorado GPU	signal		1.562	0.397	30.12		0.033	0.0083	27.94				
+tier2_d6322_whole_run	D6322	48.0	onsight	signal		8.558	2.453	2.59		0.178						
+tier2_d6322_whole_run	D6322	48.0	RawHash2	signal		153.256	5.08	9.97		3.193						
+tier2_d6322_whole_run	D6322	48.0	Sigmap	signal		313.687	11.461	86.17		6.535						
+tier2_d6322_whole_run	D6322	48.0	Kraken2	source		0.529	0.091	89.63		0.011						
+tier2_d6322_whole_run	D6322	48.0	Kraken2	basecalls		0.551	0.102	89.63		0.011			8.378	165.88	8.367	76.25
+tier2_d6322_whole_run	D6322	48.0	Kraken2	gpu_basecalls		0.551	0.102	89.63		0.011	0.0083	27.94	0.044	117.57	0.033	
+tier2_d6322_whole_run	D6322	48.0	Centrifuger	source		11.689	0.447	71.58		0.244						
+tier2_d6322_whole_run	D6322	48.0	Centrifuger	basecalls		10.63	0.404	71.61		0.221			8.588	147.86	8.367	76.25
+tier2_d6322_whole_run	D6322	48.0	Centrifuger	gpu_basecalls		10.63	0.404	71.61		0.221	0.0083	27.94	0.254	99.55	0.033	
+tier2_d6322_whole_run	D6322	48.0	sylph	source		0.029	0.03	10.11		0.001						
+tier2_d6322_whole_run	D6322	48.0	sylph	basecalls		0.032	0.027	10.11		0.001			8.367	86.36	8.367	76.25
+tier2_d6322_whole_run	D6322	48.0	sylph	gpu_basecalls		0.032	0.027	10.11		0.001	0.0083	27.94	0.033	38.05	0.033	
+tier4_zymo_log	Log	46.75	Dorado	signal	32	577.34	18.98	61.17	15.43	12.349						
+tier4_zymo_log	Log	46.75	Dorado GPU	signal		3.136	0.623	31.57		0.067	0.0133	31.74				
+tier4_zymo_log	Log	46.75	onsight	signal		9.569	2.656	2.46		0.205						
+tier4_zymo_log	Log	46.75	RawHash2	signal		418.444	13.687	9.83		8.951						
+tier4_zymo_log	Log	46.75	Sigmap	signal		633.917	22.523	38.8		13.56						
+tier4_zymo_log	Log	46.75	Kraken2	source		0.652	0.094	89.27		0.014						
+tier4_zymo_log	Log	46.75	Kraken2	basecalls		0.656	0.139	89.26		0.014			12.363	150.43	12.349	61.17
+tier4_zymo_log	Log	46.75	Kraken2	gpu_basecalls		0.656	0.139	89.26		0.014	0.0133	31.74	0.081	121.0	0.067	
+tier4_zymo_log	Log	46.75	Centrifuger	source		10.066	0.387	72.59		0.215						
+tier4_zymo_log	Log	46.75	Centrifuger	basecalls		14.452	0.536	68.73		0.309			12.659	129.9	12.349	61.17
+tier4_zymo_log	Log	46.75	Centrifuger	gpu_basecalls		14.452	0.536	68.73		0.309	0.0133	31.74	0.376	100.47	0.067	
+tier4_zymo_log	Log	46.75	sylph	source		0.058	0.044	10.11		0.001						
+tier4_zymo_log	Log	46.75	sylph	basecalls		0.06	0.034	10.11		0.001			12.351	71.28	12.349	61.17
+tier4_zymo_log	Log	46.75	sylph	gpu_basecalls		0.06	0.034	10.11		0.001	0.0133	31.74	0.068	41.85	0.067	

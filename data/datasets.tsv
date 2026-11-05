@@ -1,0 +1,11 @@
+folder	name_in_paper	kind	pore	sampling_khz	kit	reads	signal_gsamples	run_hours	source	accession	paper
+tier1_sim_sample1_r9	Simulated R9.4.1, mixture 1	simulated	R9.4.1	4		100000	9.03	1.42	squigulator 0.4.0 (data/simulation)		
+tier1_sim_sample2_r9	Simulated R9.4.1, mixture 2	simulated	R9.4.1	4		100000	9.01	1.45	squigulator 0.4.0 (data/simulation)		
+tier1_sim_sample3_r9	Simulated R9.4.1, mixture 3	simulated	R9.4.1	4		100000	9.04	1.48	squigulator 0.4.0 (data/simulation)		
+tier1_sim_sample1_r10	Simulated R10.4.1, mixture 1	simulated	R10.4.1	5		100000	12.97	1.65	squigulator 0.4.0 (data/simulation)		
+tier1_sim_sample2_r10	Simulated R10.4.1, mixture 2	simulated	R10.4.1	5		100000	12.94	1.62	squigulator 0.4.0 (data/simulation)		
+tier1_sim_sample3_r10	Simulated R10.4.1, mixture 3	simulated	R10.4.1	5		100000	12.95	1.61	squigulator 0.4.0 (data/simulation)		
+tier3_d6331_control_run	Zymo mock D6331	mock community	R9.4.1	4	SQK-LSK109	106955	4.9	0.99	ENA	PRJEB44844, run ERR7012817	Martin 2022
+tier2_d6322_whole_run	Zymo mock D6322	mock community	R9.4.1	4	SQK-LSK109	802603	133.26	48.0	SRA	SRR13127889 (signal), SRR11071395 (basecalls), BioProject PRJNA604456	Kovaka 2021
+tier4_zymo_log	Zymo mock D6310 (Log)	mock community	R9.4.1	4	SQK-LSK109	3667480	180.16	46.75	ENA	ERR2887850	Nicholls 2019
+pathogen_surveillance_r10	Spiked sputum run	spiked sample, no read-level truth	R10.4.1	5	SQK-RPB114-24	11298640	326.52	72	Oxford Nanopore open data	s3://ont-open-data/pathogen_surveillance_2025.09	ONT 2025

@@ -1,0 +1,667 @@
+tool	dataset	group	reads	target	expected	labelled_reads	called	first_call_read	first_call_hours	result
+RawHash2	tier1_sim_sample1_r9	Simulated R9.4.1	signal	L. monocytogenes	absent		yes	588	0.0325	FP
+RawHash2	tier1_sim_sample1_r9	Simulated R9.4.1	signal	S. enterica	absent		yes	3305	0.0803	FP
+RawHash2	tier1_sim_sample1_r9	Simulated R9.4.1	signal	C. neoformans	absent		yes	983	0.0325	FP
+RawHash2	tier1_sim_sample1_r9	Simulated R9.4.1	signal	M. tuberculosis	absent		yes	3467	0.0803	FP
+RawHash2	tier1_sim_sample1_r9	Simulated R9.4.1	signal	N. gonorrhoeae	absent		yes	6589	0.1353	FP
+RawHash2	tier1_sim_sample1_r9	Simulated R9.4.1	signal	S. pyogenes	absent		yes	3085	0.0803	FP
+RawHash2	tier1_sim_sample1_r9	Simulated R9.4.1	signal	S. agalactiae	absent		yes	4885	0.09882	FP
+RawHash2	tier1_sim_sample1_r9	Simulated R9.4.1	signal	S. pneumoniae	absent		yes	1220	0.04689	FP
+RawHash2	tier1_sim_sample1_r9	Simulated R9.4.1	signal	H. influenzae	absent		yes	646	0.0325	FP
+RawHash2	tier1_sim_sample1_r9	Simulated R9.4.1	signal	C. difficile	absent		yes	2070	0.05991	FP
+RawHash2	tier1_sim_sample1_r9	Simulated R9.4.1	signal	C. jejuni	absent		yes	10359	0.20557	FP
+RawHash2	tier1_sim_sample1_r9	Simulated R9.4.1	signal	B. pertussis	absent		yes	396	0.02682	FP
+RawHash2	tier1_sim_sample1_r9	Simulated R9.4.1	signal	M. genitalium	absent		yes	5327	0.11421	FP
+RawHash2	tier1_sim_sample1_r9	Simulated R9.4.1	signal	C. auris	absent		yes	1688	0.05419	FP
+RawHash2	tier1_sim_sample1_r9	Simulated R9.4.1	signal	C. albicans	absent		yes	1001	0.04222	FP
+RawHash2	tier1_sim_sample1_r9	Simulated R9.4.1	signal	A. fumigatus	absent		yes	69	0.01919	FP
+Sigmap	tier1_sim_sample1_r9	Simulated R9.4.1	signal	L. monocytogenes	absent		yes	15613	0.2778	FP
+Sigmap	tier1_sim_sample1_r9	Simulated R9.4.1	signal	S. enterica	absent		yes	29719	0.47604	FP
+Sigmap	tier1_sim_sample1_r9	Simulated R9.4.1	signal	C. neoformans	absent		yes	220	0.02172	FP
+Sigmap	tier1_sim_sample1_r9	Simulated R9.4.1	signal	M. tuberculosis	absent		yes	185	0.01929	FP
+Sigmap	tier1_sim_sample1_r9	Simulated R9.4.1	signal	N. gonorrhoeae	absent		yes	6184	0.1353	FP
+Sigmap	tier1_sim_sample1_r9	Simulated R9.4.1	signal	S. pyogenes	absent		yes	13395	0.25177	FP
+Sigmap	tier1_sim_sample1_r9	Simulated R9.4.1	signal	S. agalactiae	absent		yes	452	0.02682	FP
+Sigmap	tier1_sim_sample1_r9	Simulated R9.4.1	signal	S. pneumoniae	absent		yes	6702	0.1411	FP
+Sigmap	tier1_sim_sample1_r9	Simulated R9.4.1	signal	H. influenzae	absent		yes	2828	0.07641	FP
+Sigmap	tier1_sim_sample1_r9	Simulated R9.4.1	signal	C. difficile	absent		yes	616	0.0325	FP
+Sigmap	tier1_sim_sample1_r9	Simulated R9.4.1	signal	C. jejuni	absent		yes	19072	0.3216	FP
+Sigmap	tier1_sim_sample1_r9	Simulated R9.4.1	signal	B. pertussis	absent		yes	2870	0.07641	FP
+Sigmap	tier1_sim_sample1_r9	Simulated R9.4.1	signal	M. genitalium	absent		yes	6271	0.1353	FP
+Sigmap	tier1_sim_sample1_r9	Simulated R9.4.1	signal	C. auris	absent		yes	324	0.02682	FP
+Sigmap	tier1_sim_sample1_r9	Simulated R9.4.1	signal	C. albicans	absent		yes	1057	0.04435	FP
+Sigmap	tier1_sim_sample1_r9	Simulated R9.4.1	signal	A. fumigatus	absent		yes	1411	0.04689	FP
+Kraken2	tier1_sim_sample1_r9	Simulated R9.4.1	error_free	S. enterica	absent		yes	47024	0.72547	FP
+Kraken2	tier1_sim_sample1_r9	Simulated R9.4.1	error_free	C. jejuni	absent		yes	5905	0.12572	FP
+Kraken2	tier1_sim_sample1_r9	Simulated R9.4.1	basecalls	S. enterica	absent		yes	82090	1.17373	FP
+Kraken2	tier1_sim_sample1_r9	Simulated R9.4.1	basecalls	C. difficile	absent		yes	98962	1.40476	FP
+Kraken2	tier1_sim_sample1_r9	Simulated R9.4.1	basecalls	C. jejuni	absent		yes	32448	0.51791	FP
+Kraken2	tier1_sim_sample1_r9	Simulated R9.4.1	gpu_basecalls	L. monocytogenes	absent		yes	15036	0.26923	FP
+Kraken2	tier1_sim_sample1_r9	Simulated R9.4.1	gpu_basecalls	S. enterica	absent		yes	26792	0.42894	FP
+Kraken2	tier1_sim_sample1_r9	Simulated R9.4.1	gpu_basecalls	C. difficile	absent		yes	98962	1.40476	FP
+Kraken2	tier1_sim_sample1_r9	Simulated R9.4.1	gpu_basecalls	C. jejuni	absent		yes	10220	0.20557	FP
+Centrifuger	tier1_sim_sample1_r9	Simulated R9.4.1	error_free	S. enterica	absent		yes	19743	0.33544	FP
+Centrifuger	tier1_sim_sample1_r9	Simulated R9.4.1	error_free	S. pneumoniae	absent		yes	44700	0.69905	FP
+Centrifuger	tier1_sim_sample1_r9	Simulated R9.4.1	error_free	C. jejuni	absent		yes	5905	0.12572	FP
+Centrifuger	tier1_sim_sample1_r9	Simulated R9.4.1	basecalls	S. enterica	absent		yes	27929	0.44997	FP
+Centrifuger	tier1_sim_sample1_r9	Simulated R9.4.1	basecalls	C. neoformans	absent		yes	24426	0.39017	FP
+Centrifuger	tier1_sim_sample1_r9	Simulated R9.4.1	basecalls	S. agalactiae	absent		yes	31271	0.51355	FP
+Centrifuger	tier1_sim_sample1_r9	Simulated R9.4.1	basecalls	S. pneumoniae	absent		yes	17022	0.29715	FP
+Centrifuger	tier1_sim_sample1_r9	Simulated R9.4.1	basecalls	C. jejuni	absent		yes	73880	1.0764	FP
+Centrifuger	tier1_sim_sample1_r9	Simulated R9.4.1	basecalls	C. albicans	absent		yes	68624	1.00854	FP
+Centrifuger	tier1_sim_sample1_r9	Simulated R9.4.1	gpu_basecalls	L. monocytogenes	absent		yes	75342	1.09508	FP
+Centrifuger	tier1_sim_sample1_r9	Simulated R9.4.1	gpu_basecalls	S. enterica	absent		yes	23424	0.37915	FP
+Centrifuger	tier1_sim_sample1_r9	Simulated R9.4.1	gpu_basecalls	C. neoformans	absent		yes	55873	0.86827	FP
+Centrifuger	tier1_sim_sample1_r9	Simulated R9.4.1	gpu_basecalls	S. pneumoniae	absent		yes	97005	1.37888	FP
+Centrifuger	tier1_sim_sample1_r9	Simulated R9.4.1	gpu_basecalls	C. difficile	absent		yes	33258	0.52686	FP
+Centrifuger	tier1_sim_sample1_r9	Simulated R9.4.1	gpu_basecalls	C. jejuni	absent		yes	10220	0.20557	FP
+Centrifuger	tier1_sim_sample1_r9	Simulated R9.4.1	gpu_basecalls	C. albicans	absent		yes	2274	0.06113	FP
+sylph	tier1_sim_sample1_r9	Simulated R9.4.1	error_free	Enterobacter	present	10	no			FN
+sylph	tier1_sim_sample1_r9	Simulated R9.4.1	error_free	P. aeruginosa	present	10	no			FN
+sylph	tier1_sim_sample1_r9	Simulated R9.4.1	basecalls	Enterobacter	present	10	no			FN
+sylph	tier1_sim_sample1_r9	Simulated R9.4.1	basecalls	P. aeruginosa	present	10	no			FN
+sylph	tier1_sim_sample1_r9	Simulated R9.4.1	gpu_basecalls	Enterobacter	present	10	no			FN
+sylph	tier1_sim_sample1_r9	Simulated R9.4.1	gpu_basecalls	K. pneumoniae	present	100	no			FN
+sylph	tier1_sim_sample1_r9	Simulated R9.4.1	gpu_basecalls	P. aeruginosa	present	10	no			FN
+RawHash2	tier1_sim_sample2_r9	Simulated R9.4.1	signal	L. monocytogenes	absent		yes	6299	0.13271	FP
+RawHash2	tier1_sim_sample2_r9	Simulated R9.4.1	signal	S. enterica	absent		yes	3232	0.091	FP
+RawHash2	tier1_sim_sample2_r9	Simulated R9.4.1	signal	C. neoformans	absent		yes	12	0.01864	FP
+RawHash2	tier1_sim_sample2_r9	Simulated R9.4.1	signal	M. tuberculosis	absent		yes	498	0.02464	FP
+RawHash2	tier1_sim_sample2_r9	Simulated R9.4.1	signal	N. gonorrhoeae	absent		yes	2335	0.07592	FP
+RawHash2	tier1_sim_sample2_r9	Simulated R9.4.1	signal	S. pyogenes	absent		yes	4473	0.10758	FP
+RawHash2	tier1_sim_sample2_r9	Simulated R9.4.1	signal	S. agalactiae	absent		yes	1411	0.04885	FP
+RawHash2	tier1_sim_sample2_r9	Simulated R9.4.1	signal	S. pneumoniae	absent		yes	821	0.03609	FP
+RawHash2	tier1_sim_sample2_r9	Simulated R9.4.1	signal	H. influenzae	absent		yes	533	0.03007	FP
+RawHash2	tier1_sim_sample2_r9	Simulated R9.4.1	signal	C. difficile	absent		yes	502	0.02464	FP
+RawHash2	tier1_sim_sample2_r9	Simulated R9.4.1	signal	C. jejuni	absent		yes	2312	0.07592	FP
+RawHash2	tier1_sim_sample2_r9	Simulated R9.4.1	signal	B. pertussis	absent		yes	649	0.03609	FP
+RawHash2	tier1_sim_sample2_r9	Simulated R9.4.1	signal	M. genitalium	absent		yes	6285	0.13271	FP
+RawHash2	tier1_sim_sample2_r9	Simulated R9.4.1	signal	C. auris	absent		yes	2384	0.07592	FP
+RawHash2	tier1_sim_sample2_r9	Simulated R9.4.1	signal	C. albicans	absent		yes	897	0.03609	FP
+RawHash2	tier1_sim_sample2_r9	Simulated R9.4.1	signal	A. fumigatus	absent		yes	452	0.02464	FP
+Sigmap	tier1_sim_sample2_r9	Simulated R9.4.1	signal	L. monocytogenes	absent		yes	15914	0.28444	FP
+Sigmap	tier1_sim_sample2_r9	Simulated R9.4.1	signal	S. enterica	absent		yes	5589	0.11678	FP
+Sigmap	tier1_sim_sample2_r9	Simulated R9.4.1	signal	C. neoformans	absent		yes	758	0.03609	FP
+Sigmap	tier1_sim_sample2_r9	Simulated R9.4.1	signal	M. tuberculosis	absent		yes	881	0.03609	FP
+Sigmap	tier1_sim_sample2_r9	Simulated R9.4.1	signal	N. gonorrhoeae	absent		yes	3574	0.091	FP
+Sigmap	tier1_sim_sample2_r9	Simulated R9.4.1	signal	S. pyogenes	absent		yes	14278	0.2489	FP
+Sigmap	tier1_sim_sample2_r9	Simulated R9.4.1	signal	S. agalactiae	absent		yes	13080	0.23813	FP
+Sigmap	tier1_sim_sample2_r9	Simulated R9.4.1	signal	S. pneumoniae	absent		yes	7070	0.13483	FP
+Sigmap	tier1_sim_sample2_r9	Simulated R9.4.1	signal	H. influenzae	absent		yes	15077	0.26138	FP
+Sigmap	tier1_sim_sample2_r9	Simulated R9.4.1	signal	C. difficile	absent		yes	66	0.01864	FP
+Sigmap	tier1_sim_sample2_r9	Simulated R9.4.1	signal	C. jejuni	absent		yes	8940	0.17566	FP
+Sigmap	tier1_sim_sample2_r9	Simulated R9.4.1	signal	B. pertussis	absent		yes	1978	0.07171	FP
+Sigmap	tier1_sim_sample2_r9	Simulated R9.4.1	signal	M. genitalium	absent		yes	3672	0.091	FP
+Sigmap	tier1_sim_sample2_r9	Simulated R9.4.1	signal	C. auris	absent		yes	9437	0.18484	FP
+Sigmap	tier1_sim_sample2_r9	Simulated R9.4.1	signal	C. albicans	absent		yes	406	0.02464	FP
+Sigmap	tier1_sim_sample2_r9	Simulated R9.4.1	signal	A. fumigatus	absent		yes	727	0.03609	FP
+Kraken2	tier1_sim_sample2_r9	Simulated R9.4.1	error_free	C. jejuni	absent		yes	12057	0.22192	FP
+Kraken2	tier1_sim_sample2_r9	Simulated R9.4.1	basecalls	S. enterica	absent		yes	30219	0.48329	FP
+Kraken2	tier1_sim_sample2_r9	Simulated R9.4.1	basecalls	S. pyogenes	absent		yes	36997	0.55695	FP
+Kraken2	tier1_sim_sample2_r9	Simulated R9.4.1	basecalls	S. pneumoniae	absent		yes	19173	0.3184	FP
+Kraken2	tier1_sim_sample2_r9	Simulated R9.4.1	basecalls	C. difficile	absent		yes	26221	0.41657	FP
+Kraken2	tier1_sim_sample2_r9	Simulated R9.4.1	basecalls	C. jejuni	absent		yes	3801	0.09433	FP
+Kraken2	tier1_sim_sample2_r9	Simulated R9.4.1	basecalls	A. fumigatus	absent		yes	84485	1.22776	FP
+Kraken2	tier1_sim_sample2_r9	Simulated R9.4.1	gpu_basecalls	S. enterica	absent		yes	30219	0.48329	FP
+Kraken2	tier1_sim_sample2_r9	Simulated R9.4.1	gpu_basecalls	S. pyogenes	absent		yes	36997	0.55695	FP
+Kraken2	tier1_sim_sample2_r9	Simulated R9.4.1	gpu_basecalls	S. pneumoniae	absent		yes	19173	0.3184	FP
+Kraken2	tier1_sim_sample2_r9	Simulated R9.4.1	gpu_basecalls	C. difficile	absent		yes	26221	0.41657	FP
+Kraken2	tier1_sim_sample2_r9	Simulated R9.4.1	gpu_basecalls	C. jejuni	absent		yes	3801	0.09433	FP
+Centrifuger	tier1_sim_sample2_r9	Simulated R9.4.1	error_free	S. enterica	absent		yes	6972	0.13483	FP
+Centrifuger	tier1_sim_sample2_r9	Simulated R9.4.1	error_free	C. jejuni	absent		yes	137	0.01864	FP
+Centrifuger	tier1_sim_sample2_r9	Simulated R9.4.1	basecalls	S. enterica	absent		yes	3894	0.09433	FP
+Centrifuger	tier1_sim_sample2_r9	Simulated R9.4.1	basecalls	C. difficile	absent		yes	99899	1.44914	FP
+Centrifuger	tier1_sim_sample2_r9	Simulated R9.4.1	basecalls	C. jejuni	absent		yes	3771	0.09433	FP
+Centrifuger	tier1_sim_sample2_r9	Simulated R9.4.1	basecalls	C. auris	absent		yes	49074	0.70175	FP
+Centrifuger	tier1_sim_sample2_r9	Simulated R9.4.1	basecalls	C. albicans	absent		yes	36889	0.55695	FP
+Centrifuger	tier1_sim_sample2_r9	Simulated R9.4.1	gpu_basecalls	L. monocytogenes	absent		yes	30360	0.48674	FP
+Centrifuger	tier1_sim_sample2_r9	Simulated R9.4.1	gpu_basecalls	S. enterica	absent		yes	3432	0.091	FP
+Centrifuger	tier1_sim_sample2_r9	Simulated R9.4.1	gpu_basecalls	S. pneumoniae	absent		yes	87137	1.26029	FP
+Centrifuger	tier1_sim_sample2_r9	Simulated R9.4.1	gpu_basecalls	C. jejuni	absent		yes	41517	0.61273	FP
+Centrifuger	tier1_sim_sample2_r9	Simulated R9.4.1	gpu_basecalls	C. auris	absent		yes	49074	0.70175	FP
+sylph	tier1_sim_sample2_r9	Simulated R9.4.1	error_free	A. baumannii	present	10	no			FN
+sylph	tier1_sim_sample2_r9	Simulated R9.4.1	error_free	K. pneumoniae	present	10	no			FN
+sylph	tier1_sim_sample2_r9	Simulated R9.4.1	basecalls	A. baumannii	present	10	no			FN
+sylph	tier1_sim_sample2_r9	Simulated R9.4.1	basecalls	K. pneumoniae	present	10	no			FN
+sylph	tier1_sim_sample2_r9	Simulated R9.4.1	gpu_basecalls	A. baumannii	present	10	no			FN
+sylph	tier1_sim_sample2_r9	Simulated R9.4.1	gpu_basecalls	K. pneumoniae	present	10	no			FN
+RawHash2	tier1_sim_sample3_r9	Simulated R9.4.1	signal	L. monocytogenes	absent		yes	1221	0.04267	FP
+RawHash2	tier1_sim_sample3_r9	Simulated R9.4.1	signal	S. enterica	absent		yes	1856	0.07288	FP
+RawHash2	tier1_sim_sample3_r9	Simulated R9.4.1	signal	C. neoformans	absent		yes	1578	0.05581	FP
+RawHash2	tier1_sim_sample3_r9	Simulated R9.4.1	signal	M. tuberculosis	absent		yes	1392	0.05581	FP
+RawHash2	tier1_sim_sample3_r9	Simulated R9.4.1	signal	N. gonorrhoeae	absent		yes	8309	0.15573	FP
+RawHash2	tier1_sim_sample3_r9	Simulated R9.4.1	signal	S. pyogenes	absent		yes	4879	0.1209	FP
+RawHash2	tier1_sim_sample3_r9	Simulated R9.4.1	signal	S. agalactiae	absent		yes	3219	0.08637	FP
+RawHash2	tier1_sim_sample3_r9	Simulated R9.4.1	signal	S. pneumoniae	absent		yes	4763	0.1209	FP
+RawHash2	tier1_sim_sample3_r9	Simulated R9.4.1	signal	H. influenzae	absent		yes	267	0.02375	FP
+RawHash2	tier1_sim_sample3_r9	Simulated R9.4.1	signal	C. difficile	absent		yes	244	0.02375	FP
+RawHash2	tier1_sim_sample3_r9	Simulated R9.4.1	signal	C. jejuni	absent		yes	2429	0.07441	FP
+RawHash2	tier1_sim_sample3_r9	Simulated R9.4.1	signal	B. pertussis	absent		yes	296	0.02375	FP
+RawHash2	tier1_sim_sample3_r9	Simulated R9.4.1	signal	M. genitalium	absent		yes	3026	0.08056	FP
+RawHash2	tier1_sim_sample3_r9	Simulated R9.4.1	signal	C. auris	absent		yes	3996	0.1039	FP
+RawHash2	tier1_sim_sample3_r9	Simulated R9.4.1	signal	C. albicans	absent		yes	1650	0.05581	FP
+RawHash2	tier1_sim_sample3_r9	Simulated R9.4.1	signal	A. fumigatus	absent		yes	816	0.03578	FP
+Sigmap	tier1_sim_sample3_r9	Simulated R9.4.1	signal	L. monocytogenes	absent		yes	4312	0.11123	FP
+Sigmap	tier1_sim_sample3_r9	Simulated R9.4.1	signal	S. enterica	absent		yes	6751	0.144	FP
+Sigmap	tier1_sim_sample3_r9	Simulated R9.4.1	signal	C. neoformans	absent		yes	540	0.03	FP
+Sigmap	tier1_sim_sample3_r9	Simulated R9.4.1	signal	M. tuberculosis	absent		yes	1517	0.05581	FP
+Sigmap	tier1_sim_sample3_r9	Simulated R9.4.1	signal	N. gonorrhoeae	absent		yes	5669	0.12837	FP
+Sigmap	tier1_sim_sample3_r9	Simulated R9.4.1	signal	S. pyogenes	absent		yes	3717	0.0962	FP
+Sigmap	tier1_sim_sample3_r9	Simulated R9.4.1	signal	S. agalactiae	absent		yes	2177	0.07288	FP
+Sigmap	tier1_sim_sample3_r9	Simulated R9.4.1	signal	S. pneumoniae	absent		yes	8471	0.16032	FP
+Sigmap	tier1_sim_sample3_r9	Simulated R9.4.1	signal	H. influenzae	absent		yes	19567	0.33178	FP
+Sigmap	tier1_sim_sample3_r9	Simulated R9.4.1	signal	C. difficile	absent		yes	1692	0.05581	FP
+Sigmap	tier1_sim_sample3_r9	Simulated R9.4.1	signal	C. jejuni	absent		yes	3357	0.08637	FP
+Sigmap	tier1_sim_sample3_r9	Simulated R9.4.1	signal	B. pertussis	absent		yes	261	0.02375	FP
+Sigmap	tier1_sim_sample3_r9	Simulated R9.4.1	signal	M. genitalium	absent		yes	43032	0.68503	FP
+Sigmap	tier1_sim_sample3_r9	Simulated R9.4.1	signal	C. auris	absent		yes	1151	0.03942	FP
+Sigmap	tier1_sim_sample3_r9	Simulated R9.4.1	signal	C. albicans	absent		yes	869	0.03578	FP
+Sigmap	tier1_sim_sample3_r9	Simulated R9.4.1	signal	A. fumigatus	absent		yes	1785	0.07288	FP
+Kraken2	tier1_sim_sample3_r9	Simulated R9.4.1	error_free	S. enterica	absent		yes	2510	0.07441	FP
+Kraken2	tier1_sim_sample3_r9	Simulated R9.4.1	error_free	C. jejuni	absent		yes	3062	0.08056	FP
+Kraken2	tier1_sim_sample3_r9	Simulated R9.4.1	basecalls	S. enterica	absent		yes	18012	0.30183	FP
+Kraken2	tier1_sim_sample3_r9	Simulated R9.4.1	basecalls	C. jejuni	absent		yes	29509	0.48288	FP
+Kraken2	tier1_sim_sample3_r9	Simulated R9.4.1	gpu_basecalls	S. enterica	absent		yes	18012	0.30183	FP
+Kraken2	tier1_sim_sample3_r9	Simulated R9.4.1	gpu_basecalls	H. influenzae	absent		yes	26425	0.43322	FP
+Kraken2	tier1_sim_sample3_r9	Simulated R9.4.1	gpu_basecalls	C. jejuni	absent		yes	24629	0.41404	FP
+Centrifuger	tier1_sim_sample3_r9	Simulated R9.4.1	error_free	S. enterica	absent		yes	2828	0.08056	FP
+Centrifuger	tier1_sim_sample3_r9	Simulated R9.4.1	error_free	C. jejuni	absent		yes	3062	0.08056	FP
+Centrifuger	tier1_sim_sample3_r9	Simulated R9.4.1	basecalls	S. enterica	absent		yes	10498	0.18473	FP
+Centrifuger	tier1_sim_sample3_r9	Simulated R9.4.1	basecalls	C. neoformans	absent		yes	7167	0.144	FP
+Centrifuger	tier1_sim_sample3_r9	Simulated R9.4.1	basecalls	H. influenzae	absent		yes	67633	1.02266	FP
+Centrifuger	tier1_sim_sample3_r9	Simulated R9.4.1	basecalls	C. difficile	absent		yes	76450	1.14354	FP
+Centrifuger	tier1_sim_sample3_r9	Simulated R9.4.1	basecalls	C. jejuni	absent		yes	46840	0.75886	FP
+Centrifuger	tier1_sim_sample3_r9	Simulated R9.4.1	basecalls	A. fumigatus	absent		yes	96562	1.41695	FP
+Centrifuger	tier1_sim_sample3_r9	Simulated R9.4.1	gpu_basecalls	L. monocytogenes	absent		yes	76699	1.14647	FP
+Centrifuger	tier1_sim_sample3_r9	Simulated R9.4.1	gpu_basecalls	S. enterica	absent		yes	10498	0.18473	FP
+Centrifuger	tier1_sim_sample3_r9	Simulated R9.4.1	gpu_basecalls	C. neoformans	absent		yes	7167	0.144	FP
+Centrifuger	tier1_sim_sample3_r9	Simulated R9.4.1	gpu_basecalls	H. influenzae	absent		yes	67633	1.02266	FP
+Centrifuger	tier1_sim_sample3_r9	Simulated R9.4.1	gpu_basecalls	C. difficile	absent		yes	76450	1.14354	FP
+Centrifuger	tier1_sim_sample3_r9	Simulated R9.4.1	gpu_basecalls	C. jejuni	absent		yes	24629	0.41404	FP
+sylph	tier1_sim_sample3_r9	Simulated R9.4.1	basecalls	Enterobacter	present	100	no			FN
+sylph	tier1_sim_sample3_r9	Simulated R9.4.1	basecalls	E. faecium	present	10	no			FN
+sylph	tier1_sim_sample3_r9	Simulated R9.4.1	basecalls	S. aureus	present	10	no			FN
+sylph	tier1_sim_sample3_r9	Simulated R9.4.1	gpu_basecalls	Enterobacter	present	100	no			FN
+sylph	tier1_sim_sample3_r9	Simulated R9.4.1	gpu_basecalls	E. faecium	present	10	no			FN
+sylph	tier1_sim_sample3_r9	Simulated R9.4.1	gpu_basecalls	S. aureus	present	10	no			FN
+RawHash2	tier1_sim_sample1_r10	Simulated R10.4.1	signal	L. monocytogenes	absent		yes	1066	0.04763	FP
+RawHash2	tier1_sim_sample1_r10	Simulated R10.4.1	signal	S. enterica	absent		yes	2893	0.09219	FP
+RawHash2	tier1_sim_sample1_r10	Simulated R10.4.1	signal	C. neoformans	absent		yes	6008	0.14005	FP
+RawHash2	tier1_sim_sample1_r10	Simulated R10.4.1	signal	M. tuberculosis	absent		yes	321	0.03076	FP
+RawHash2	tier1_sim_sample1_r10	Simulated R10.4.1	signal	N. gonorrhoeae	absent		yes	1946	0.06678	FP
+RawHash2	tier1_sim_sample1_r10	Simulated R10.4.1	signal	S. pyogenes	absent		yes	4185	0.10518	FP
+RawHash2	tier1_sim_sample1_r10	Simulated R10.4.1	signal	S. agalactiae	absent		yes	347	0.03076	FP
+RawHash2	tier1_sim_sample1_r10	Simulated R10.4.1	signal	S. pneumoniae	absent		yes	8921	0.19363	FP
+RawHash2	tier1_sim_sample1_r10	Simulated R10.4.1	signal	H. influenzae	absent		yes	4980	0.12021	FP
+RawHash2	tier1_sim_sample1_r10	Simulated R10.4.1	signal	C. difficile	absent		yes	650	0.03992	FP
+RawHash2	tier1_sim_sample1_r10	Simulated R10.4.1	signal	C. jejuni	absent		yes	21	0.01615	FP
+RawHash2	tier1_sim_sample1_r10	Simulated R10.4.1	signal	B. pertussis	absent		yes	46	0.01684	FP
+RawHash2	tier1_sim_sample1_r10	Simulated R10.4.1	signal	M. genitalium	absent		yes	45667	0.7996	FP
+RawHash2	tier1_sim_sample1_r10	Simulated R10.4.1	signal	C. auris	absent		yes	14580	0.2866	FP
+RawHash2	tier1_sim_sample1_r10	Simulated R10.4.1	signal	C. albicans	absent		yes	469	0.03076	FP
+RawHash2	tier1_sim_sample1_r10	Simulated R10.4.1	signal	A. fumigatus	absent		yes	1635	0.06013	FP
+Kraken2	tier1_sim_sample1_r10	Simulated R10.4.1	error_free	C. jejuni	absent		yes	6407	0.14005	FP
+Kraken2	tier1_sim_sample1_r10	Simulated R10.4.1	basecalls	S. enterica	absent		yes	19802	0.37423	FP
+Kraken2	tier1_sim_sample1_r10	Simulated R10.4.1	basecalls	C. difficile	absent		yes	8080	0.17235	FP
+Kraken2	tier1_sim_sample1_r10	Simulated R10.4.1	basecalls	C. jejuni	absent		yes	64194	1.07974	FP
+Kraken2	tier1_sim_sample1_r10	Simulated R10.4.1	gpu_basecalls	L. monocytogenes	absent		yes	14459	0.28176	FP
+Kraken2	tier1_sim_sample1_r10	Simulated R10.4.1	gpu_basecalls	S. enterica	absent		yes	19802	0.37423	FP
+Centrifuger	tier1_sim_sample1_r10	Simulated R10.4.1	error_free	L. monocytogenes	absent		yes	60998	1.02503	FP
+Centrifuger	tier1_sim_sample1_r10	Simulated R10.4.1	error_free	S. enterica	absent		yes	13382	0.26674	FP
+Centrifuger	tier1_sim_sample1_r10	Simulated R10.4.1	error_free	H. influenzae	absent		yes	64845	1.09269	FP
+Centrifuger	tier1_sim_sample1_r10	Simulated R10.4.1	error_free	C. jejuni	absent		yes	6407	0.14005	FP
+Centrifuger	tier1_sim_sample1_r10	Simulated R10.4.1	basecalls	C. difficile	absent		yes	27336	0.51452	FP
+Centrifuger	tier1_sim_sample1_r10	Simulated R10.4.1	basecalls	C. jejuni	absent		yes	6407	0.14005	FP
+Centrifuger	tier1_sim_sample1_r10	Simulated R10.4.1	basecalls	M. genitalium	absent		yes	34884	0.62531	FP
+Centrifuger	tier1_sim_sample1_r10	Simulated R10.4.1	gpu_basecalls	S. enterica	absent		yes	19802	0.37423	FP
+Centrifuger	tier1_sim_sample1_r10	Simulated R10.4.1	gpu_basecalls	S. agalactiae	absent		yes	92270	1.53965	FP
+Centrifuger	tier1_sim_sample1_r10	Simulated R10.4.1	gpu_basecalls	S. pneumoniae	absent		yes	32996	0.60529	FP
+Centrifuger	tier1_sim_sample1_r10	Simulated R10.4.1	gpu_basecalls	C. difficile	absent		yes	27336	0.51452	FP
+Centrifuger	tier1_sim_sample1_r10	Simulated R10.4.1	gpu_basecalls	M. genitalium	absent		yes	34884	0.62531	FP
+sylph	tier1_sim_sample1_r10	Simulated R10.4.1	error_free	Enterobacter	present	10	no			FN
+sylph	tier1_sim_sample1_r10	Simulated R10.4.1	error_free	P. aeruginosa	present	10	no			FN
+sylph	tier1_sim_sample1_r10	Simulated R10.4.1	basecalls	A. baumannii	present	100	no			FN
+sylph	tier1_sim_sample1_r10	Simulated R10.4.1	basecalls	Enterobacter	present	10	no			FN
+sylph	tier1_sim_sample1_r10	Simulated R10.4.1	basecalls	P. aeruginosa	present	10	no			FN
+sylph	tier1_sim_sample1_r10	Simulated R10.4.1	gpu_basecalls	Enterobacter	present	10	no			FN
+sylph	tier1_sim_sample1_r10	Simulated R10.4.1	gpu_basecalls	P. aeruginosa	present	10	no			FN
+RawHash2	tier1_sim_sample2_r10	Simulated R10.4.1	signal	L. monocytogenes	absent		yes	3519	0.08303	FP
+RawHash2	tier1_sim_sample2_r10	Simulated R10.4.1	signal	S. enterica	absent		yes	840	0.03677	FP
+RawHash2	tier1_sim_sample2_r10	Simulated R10.4.1	signal	C. neoformans	absent		yes	2222	0.06621	FP
+RawHash2	tier1_sim_sample2_r10	Simulated R10.4.1	signal	M. tuberculosis	absent		yes	887	0.03677	FP
+RawHash2	tier1_sim_sample2_r10	Simulated R10.4.1	signal	N. gonorrhoeae	absent		yes	36988	0.6546	FP
+RawHash2	tier1_sim_sample2_r10	Simulated R10.4.1	signal	S. pyogenes	absent		yes	20453	0.38592	FP
+RawHash2	tier1_sim_sample2_r10	Simulated R10.4.1	signal	S. agalactiae	absent		yes	708	0.03677	FP
+RawHash2	tier1_sim_sample2_r10	Simulated R10.4.1	signal	S. pneumoniae	absent		yes	7469	0.17026	FP
+RawHash2	tier1_sim_sample2_r10	Simulated R10.4.1	signal	H. influenzae	absent		yes	1409	0.04966	FP
+RawHash2	tier1_sim_sample2_r10	Simulated R10.4.1	signal	C. difficile	absent		yes	227	0.02433	FP
+RawHash2	tier1_sim_sample2_r10	Simulated R10.4.1	signal	C. jejuni	absent		yes	1554	0.05334	FP
+RawHash2	tier1_sim_sample2_r10	Simulated R10.4.1	signal	B. pertussis	absent		yes	1892	0.05792	FP
+RawHash2	tier1_sim_sample2_r10	Simulated R10.4.1	signal	M. genitalium	absent		yes	13651	0.27301	FP
+RawHash2	tier1_sim_sample2_r10	Simulated R10.4.1	signal	C. auris	absent		yes	1845	0.05435	FP
+RawHash2	tier1_sim_sample2_r10	Simulated R10.4.1	signal	C. albicans	absent		yes	61	0.02433	FP
+RawHash2	tier1_sim_sample2_r10	Simulated R10.4.1	signal	A. fumigatus	absent		yes	667	0.03677	FP
+Kraken2	tier1_sim_sample2_r10	Simulated R10.4.1	error_free	S. enterica	absent		yes	28001	0.49644	FP
+Kraken2	tier1_sim_sample2_r10	Simulated R10.4.1	error_free	C. jejuni	absent		yes	16297	0.32084	FP
+Kraken2	tier1_sim_sample2_r10	Simulated R10.4.1	basecalls	S. enterica	absent		yes	28001	0.49644	FP
+Kraken2	tier1_sim_sample2_r10	Simulated R10.4.1	gpu_basecalls	S. enterica	absent		yes	28001	0.49644	FP
+Kraken2	tier1_sim_sample2_r10	Simulated R10.4.1	gpu_basecalls	S. agalactiae	absent		yes	49783	0.84059	FP
+Kraken2	tier1_sim_sample2_r10	Simulated R10.4.1	gpu_basecalls	C. difficile	absent		yes	16749	0.32896	FP
+Kraken2	tier1_sim_sample2_r10	Simulated R10.4.1	gpu_basecalls	C. albicans	absent		yes	82437	1.37547	FP
+Centrifuger	tier1_sim_sample2_r10	Simulated R10.4.1	error_free	S. enterica	absent		yes	18569	0.36778	FP
+Centrifuger	tier1_sim_sample2_r10	Simulated R10.4.1	error_free	C. jejuni	absent		yes	9680	0.20072	FP
+Centrifuger	tier1_sim_sample2_r10	Simulated R10.4.1	basecalls	L. monocytogenes	absent		yes	56149	0.93637	FP
+Centrifuger	tier1_sim_sample2_r10	Simulated R10.4.1	basecalls	S. enterica	absent		yes	51865	0.8745	FP
+Centrifuger	tier1_sim_sample2_r10	Simulated R10.4.1	basecalls	C. neoformans	absent		yes	40023	0.69044	FP
+Centrifuger	tier1_sim_sample2_r10	Simulated R10.4.1	basecalls	S. pneumoniae	absent		yes	14512	0.28767	FP
+Centrifuger	tier1_sim_sample2_r10	Simulated R10.4.1	basecalls	C. difficile	absent		yes	4105	0.08718	FP
+Centrifuger	tier1_sim_sample2_r10	Simulated R10.4.1	basecalls	C. jejuni	absent		yes	13596	0.27301	FP
+Centrifuger	tier1_sim_sample2_r10	Simulated R10.4.1	basecalls	C. auris	absent		yes	53306	0.89866	FP
+Centrifuger	tier1_sim_sample2_r10	Simulated R10.4.1	gpu_basecalls	S. enterica	absent		yes	33720	0.60201	FP
+Centrifuger	tier1_sim_sample2_r10	Simulated R10.4.1	gpu_basecalls	S. pyogenes	absent		yes	5456	0.1371	FP
+Centrifuger	tier1_sim_sample2_r10	Simulated R10.4.1	gpu_basecalls	C. difficile	absent		yes	7835	0.17026	FP
+Centrifuger	tier1_sim_sample2_r10	Simulated R10.4.1	gpu_basecalls	C. jejuni	absent		yes	74897	1.25045	FP
+sylph	tier1_sim_sample2_r10	Simulated R10.4.1	error_free	K. pneumoniae	present	10	no			FN
+sylph	tier1_sim_sample2_r10	Simulated R10.4.1	basecalls	A. baumannii	present	10	no			FN
+sylph	tier1_sim_sample2_r10	Simulated R10.4.1	basecalls	K. pneumoniae	present	10	no			FN
+sylph	tier1_sim_sample2_r10	Simulated R10.4.1	gpu_basecalls	A. baumannii	present	10	no			FN
+sylph	tier1_sim_sample2_r10	Simulated R10.4.1	gpu_basecalls	K. pneumoniae	present	10	no			FN
+RawHash2	tier1_sim_sample3_r10	Simulated R10.4.1	signal	L. monocytogenes	absent		yes	191	0.02329	FP
+RawHash2	tier1_sim_sample3_r10	Simulated R10.4.1	signal	S. enterica	absent		yes	1216	0.0555	FP
+RawHash2	tier1_sim_sample3_r10	Simulated R10.4.1	signal	C. neoformans	absent		yes	477	0.0291	FP
+RawHash2	tier1_sim_sample3_r10	Simulated R10.4.1	signal	M. tuberculosis	absent		yes	981	0.04192	FP
+RawHash2	tier1_sim_sample3_r10	Simulated R10.4.1	signal	N. gonorrhoeae	absent		yes	2059	0.07073	FP
+RawHash2	tier1_sim_sample3_r10	Simulated R10.4.1	signal	S. pyogenes	absent		yes	3016	0.09937	FP
+RawHash2	tier1_sim_sample3_r10	Simulated R10.4.1	signal	S. agalactiae	absent		yes	28	0.0185	FP
+RawHash2	tier1_sim_sample3_r10	Simulated R10.4.1	signal	S. pneumoniae	absent		yes	6259	0.1622	FP
+RawHash2	tier1_sim_sample3_r10	Simulated R10.4.1	signal	H. influenzae	absent		yes	9477	0.21006	FP
+RawHash2	tier1_sim_sample3_r10	Simulated R10.4.1	signal	C. difficile	absent		yes	17	0.0185	FP
+RawHash2	tier1_sim_sample3_r10	Simulated R10.4.1	signal	C. jejuni	absent		yes	629	0.03714	FP
+RawHash2	tier1_sim_sample3_r10	Simulated R10.4.1	signal	B. pertussis	absent		yes	121	0.02231	FP
+RawHash2	tier1_sim_sample3_r10	Simulated R10.4.1	signal	M. genitalium	absent		yes	9947	0.21486	FP
+RawHash2	tier1_sim_sample3_r10	Simulated R10.4.1	signal	C. auris	absent		yes	7909	0.19386	FP
+RawHash2	tier1_sim_sample3_r10	Simulated R10.4.1	signal	C. albicans	absent		yes	91	0.02231	FP
+RawHash2	tier1_sim_sample3_r10	Simulated R10.4.1	signal	A. fumigatus	absent		yes	732	0.04131	FP
+Kraken2	tier1_sim_sample3_r10	Simulated R10.4.1	error_free	S. enterica	absent		yes	37178	0.6851	FP
+Kraken2	tier1_sim_sample3_r10	Simulated R10.4.1	error_free	C. jejuni	absent		yes	970	0.04192	FP
+Kraken2	tier1_sim_sample3_r10	Simulated R10.4.1	basecalls	S. enterica	absent		yes	85550	1.40825	FP
+Kraken2	tier1_sim_sample3_r10	Simulated R10.4.1	basecalls	S. pneumoniae	absent		yes	52124	0.88509	FP
+Kraken2	tier1_sim_sample3_r10	Simulated R10.4.1	basecalls	C. difficile	absent		yes	72637	1.23947	FP
+Kraken2	tier1_sim_sample3_r10	Simulated R10.4.1	basecalls	C. auris	absent		yes	30344	0.58293	FP
+Kraken2	tier1_sim_sample3_r10	Simulated R10.4.1	gpu_basecalls	S. enterica	absent		yes	85550	1.40825	FP
+Kraken2	tier1_sim_sample3_r10	Simulated R10.4.1	gpu_basecalls	S. pneumoniae	absent		yes	52124	0.88509	FP
+Kraken2	tier1_sim_sample3_r10	Simulated R10.4.1	gpu_basecalls	H. influenzae	absent		yes	99698	1.60578	FP
+Centrifuger	tier1_sim_sample3_r10	Simulated R10.4.1	error_free	S. enterica	absent		yes	5339	0.14263	FP
+Centrifuger	tier1_sim_sample3_r10	Simulated R10.4.1	error_free	C. jejuni	absent		yes	3680	0.11644	FP
+Centrifuger	tier1_sim_sample3_r10	Simulated R10.4.1	basecalls	L. monocytogenes	absent		yes	42193	0.74308	FP
+Centrifuger	tier1_sim_sample3_r10	Simulated R10.4.1	basecalls	S. enterica	absent		yes	344	0.0291	FP
+Centrifuger	tier1_sim_sample3_r10	Simulated R10.4.1	basecalls	C. difficile	absent		yes	19956	0.40294	FP
+Centrifuger	tier1_sim_sample3_r10	Simulated R10.4.1	gpu_basecalls	S. enterica	absent		yes	12045	0.262	FP
+Centrifuger	tier1_sim_sample3_r10	Simulated R10.4.1	gpu_basecalls	C. neoformans	absent		yes	52020	0.88509	FP
+Centrifuger	tier1_sim_sample3_r10	Simulated R10.4.1	gpu_basecalls	H. influenzae	absent		yes	48043	0.82447	FP
+Centrifuger	tier1_sim_sample3_r10	Simulated R10.4.1	gpu_basecalls	C. jejuni	absent		yes	49963	0.85779	FP
+sylph	tier1_sim_sample3_r10	Simulated R10.4.1	error_free	E. faecium	present	10	no			FN
+sylph	tier1_sim_sample3_r10	Simulated R10.4.1	error_free	S. aureus	present	10	no			FN
+sylph	tier1_sim_sample3_r10	Simulated R10.4.1	basecalls	Enterobacter	present	100	no			FN
+sylph	tier1_sim_sample3_r10	Simulated R10.4.1	basecalls	E. faecium	present	10	no			FN
+sylph	tier1_sim_sample3_r10	Simulated R10.4.1	basecalls	S. aureus	present	10	no			FN
+sylph	tier1_sim_sample3_r10	Simulated R10.4.1	gpu_basecalls	Enterobacter	present	100	no			FN
+sylph	tier1_sim_sample3_r10	Simulated R10.4.1	gpu_basecalls	E. faecium	present	10	no			FN
+sylph	tier1_sim_sample3_r10	Simulated R10.4.1	gpu_basecalls	S. aureus	present	10	no			FN
+RawHash2	tier3_d6331_control_run	D6331	signal	A. baumannii	absent		yes	3545	0.0568	FP
+RawHash2	tier3_d6331_control_run	D6331	signal	Enterobacter	absent		yes	745	0.0248	FP
+RawHash2	tier3_d6331_control_run	D6331	signal	E. faecium	absent		yes	731	0.0248	FP
+RawHash2	tier3_d6331_control_run	D6331	signal	K. pneumoniae	absent		yes	3072	0.0523	FP
+RawHash2	tier3_d6331_control_run	D6331	signal	P. aeruginosa	absent		yes	5199	0.073	FP
+RawHash2	tier3_d6331_control_run	D6331	signal	S. aureus	absent		yes	7242	0.0943	FP
+RawHash2	tier3_d6331_control_run	D6331	signal	L. monocytogenes	absent		yes	3474	0.0561	FP
+RawHash2	tier3_d6331_control_run	D6331	signal	E. faecalis	absent		yes	8985	0.1117	FP
+RawHash2	tier3_d6331_control_run	D6331	signal	C. neoformans	absent		yes	2016	0.0435	FP
+RawHash2	tier3_d6331_control_run	D6331	signal	M. tuberculosis	absent		yes	14197	0.1608	FP
+RawHash2	tier3_d6331_control_run	D6331	signal	N. gonorrhoeae	absent		yes	4007	0.0609	FP
+RawHash2	tier3_d6331_control_run	D6331	signal	S. pyogenes	absent		yes	4088	0.0617	FP
+RawHash2	tier3_d6331_control_run	D6331	signal	S. agalactiae	absent		yes	5848	0.0795	FP
+RawHash2	tier3_d6331_control_run	D6331	signal	S. pneumoniae	absent		yes	716	0.0248	FP
+RawHash2	tier3_d6331_control_run	D6331	signal	H. influenzae	absent		yes	2879	0.0505	FP
+RawHash2	tier3_d6331_control_run	D6331	signal	C. jejuni	absent		yes	5077	0.0718	FP
+RawHash2	tier3_d6331_control_run	D6331	signal	B. pertussis	absent		yes	3051	0.0521	FP
+RawHash2	tier3_d6331_control_run	D6331	signal	M. genitalium	absent		yes	32444	0.3324	FP
+RawHash2	tier3_d6331_control_run	D6331	signal	C. auris	absent		yes	2321	0.0458	FP
+RawHash2	tier3_d6331_control_run	D6331	signal	A. fumigatus	absent		yes	728	0.0248	FP
+Sigmap	tier3_d6331_control_run	D6331	signal	A. baumannii	absent		yes	2030	0.0436	FP
+Sigmap	tier3_d6331_control_run	D6331	signal	Enterobacter	absent		yes	4	0.0152	FP
+Sigmap	tier3_d6331_control_run	D6331	signal	E. faecium	absent		yes	1597	0.0379	FP
+Sigmap	tier3_d6331_control_run	D6331	signal	K. pneumoniae	absent		yes	225	0.0176	FP
+Sigmap	tier3_d6331_control_run	D6331	signal	P. aeruginosa	absent		yes	90	0.0161	FP
+Sigmap	tier3_d6331_control_run	D6331	signal	S. aureus	absent		yes	655	0.0242	FP
+Sigmap	tier3_d6331_control_run	D6331	signal	L. monocytogenes	absent		yes	1148	0.0313	FP
+Sigmap	tier3_d6331_control_run	D6331	signal	E. faecalis	absent		yes	763	0.0248	FP
+Sigmap	tier3_d6331_control_run	D6331	signal	C. neoformans	absent		yes	200	0.0174	FP
+Sigmap	tier3_d6331_control_run	D6331	signal	M. tuberculosis	absent		yes	1015	0.0302	FP
+Sigmap	tier3_d6331_control_run	D6331	signal	N. gonorrhoeae	absent		yes	6692	0.0882	FP
+Sigmap	tier3_d6331_control_run	D6331	signal	S. pyogenes	absent		yes	3937	0.0602	FP
+Sigmap	tier3_d6331_control_run	D6331	signal	S. agalactiae	absent		yes	1813	0.042	FP
+Sigmap	tier3_d6331_control_run	D6331	signal	S. pneumoniae	absent		yes	1119	0.0313	FP
+Sigmap	tier3_d6331_control_run	D6331	signal	H. influenzae	absent		yes	16463	0.1811	FP
+Sigmap	tier3_d6331_control_run	D6331	signal	C. jejuni	absent		yes	138	0.0167	FP
+Sigmap	tier3_d6331_control_run	D6331	signal	B. pertussis	absent		yes	3335	0.0547	FP
+Sigmap	tier3_d6331_control_run	D6331	signal	M. genitalium	absent		yes	7465	0.0966	FP
+Sigmap	tier3_d6331_control_run	D6331	signal	C. auris	absent		yes	1742	0.0415	FP
+Sigmap	tier3_d6331_control_run	D6331	signal	A. fumigatus	absent		yes	216	0.0175	FP
+Kraken2	tier3_d6331_control_run	D6331	source	Enterobacter	absent		yes	1349	0.0361	FP
+Kraken2	tier3_d6331_control_run	D6331	source	E. faecium	absent		yes	17935	0.1945	FP
+Kraken2	tier3_d6331_control_run	D6331	source	K. pneumoniae	absent		yes	5441	0.0755	FP
+Kraken2	tier3_d6331_control_run	D6331	basecalls	Enterobacter	absent		yes	2171	0.0447	FP
+Kraken2	tier3_d6331_control_run	D6331	basecalls	E. faecium	absent		yes	17935	0.1945	FP
+Kraken2	tier3_d6331_control_run	D6331	basecalls	K. pneumoniae	absent		yes	786	0.0248	FP
+Kraken2	tier3_d6331_control_run	D6331	basecalls	L. monocytogenes	absent		yes	36195	0.3666	FP
+Kraken2	tier3_d6331_control_run	D6331	basecalls	C. auris	absent		yes	80594	0.7624	FP
+Kraken2	tier3_d6331_control_run	D6331	gpu_basecalls	Enterobacter	absent		yes	5534	0.0764	FP
+Kraken2	tier3_d6331_control_run	D6331	gpu_basecalls	E. faecium	absent		yes	25046	0.2623	FP
+Kraken2	tier3_d6331_control_run	D6331	gpu_basecalls	K. pneumoniae	absent		yes	786	0.0248	FP
+Kraken2	tier3_d6331_control_run	D6331	gpu_basecalls	L. monocytogenes	absent		yes	36195	0.3666	FP
+Centrifuger	tier3_d6331_control_run	D6331	source	A. baumannii	absent		yes	70244	0.6714	FP
+Centrifuger	tier3_d6331_control_run	D6331	source	Enterobacter	absent		yes	81646	0.7724	FP
+Centrifuger	tier3_d6331_control_run	D6331	source	E. faecium	absent		yes	47116	0.4636	FP
+Centrifuger	tier3_d6331_control_run	D6331	source	K. pneumoniae	absent		yes	3268	0.0542	FP
+Centrifuger	tier3_d6331_control_run	D6331	source	P. aeruginosa	absent		yes	9876	0.1204	FP
+Centrifuger	tier3_d6331_control_run	D6331	source	S. aureus	absent		yes	74595	0.7096	FP
+Centrifuger	tier3_d6331_control_run	D6331	source	E. faecalis	absent		yes	75906	0.7212	FP
+Centrifuger	tier3_d6331_control_run	D6331	source	M. tuberculosis	absent		yes	19613	0.2097	FP
+Centrifuger	tier3_d6331_control_run	D6331	basecalls	A. baumannii	absent		yes	67835	0.6498	FP
+Centrifuger	tier3_d6331_control_run	D6331	basecalls	Enterobacter	absent		yes	25746	0.2692	FP
+Centrifuger	tier3_d6331_control_run	D6331	basecalls	E. faecium	absent		yes	4037	0.0612	FP
+Centrifuger	tier3_d6331_control_run	D6331	basecalls	K. pneumoniae	absent		yes	3420	0.0556	FP
+Centrifuger	tier3_d6331_control_run	D6331	basecalls	P. aeruginosa	absent		yes	40518	0.4052	FP
+Centrifuger	tier3_d6331_control_run	D6331	basecalls	S. aureus	absent		yes	23552	0.2478	FP
+Centrifuger	tier3_d6331_control_run	D6331	basecalls	L. monocytogenes	absent		yes	36195	0.3666	FP
+Centrifuger	tier3_d6331_control_run	D6331	basecalls	E. faecalis	absent		yes	77487	0.7354	FP
+Centrifuger	tier3_d6331_control_run	D6331	basecalls	M. tuberculosis	absent		yes	19613	0.2097	FP
+Centrifuger	tier3_d6331_control_run	D6331	basecalls	N. gonorrhoeae	absent		yes	23625	0.2485	FP
+Centrifuger	tier3_d6331_control_run	D6331	basecalls	H. influenzae	absent		yes	62027	0.5993	FP
+Centrifuger	tier3_d6331_control_run	D6331	gpu_basecalls	A. baumannii	absent		yes	23119	0.2436	FP
+Centrifuger	tier3_d6331_control_run	D6331	gpu_basecalls	Enterobacter	absent		yes	35894	0.3637	FP
+Centrifuger	tier3_d6331_control_run	D6331	gpu_basecalls	K. pneumoniae	absent		yes	3420	0.0556	FP
+Centrifuger	tier3_d6331_control_run	D6331	gpu_basecalls	P. aeruginosa	absent		yes	6971	0.0914	FP
+Centrifuger	tier3_d6331_control_run	D6331	gpu_basecalls	S. aureus	absent		yes	27342	0.284	FP
+Centrifuger	tier3_d6331_control_run	D6331	gpu_basecalls	M. tuberculosis	absent		yes	19613	0.2097	FP
+Centrifuger	tier3_d6331_control_run	D6331	gpu_basecalls	N. gonorrhoeae	absent		yes	82637	0.7814	FP
+Centrifuger	tier3_d6331_control_run	D6331	gpu_basecalls	H. influenzae	absent		yes	31871	0.327	FP
+Centrifuger	tier3_d6331_control_run	D6331	gpu_basecalls	C. jejuni	absent		yes	19897	0.2122	FP
+sylph	tier3_d6331_control_run	D6331	source	S. enterica	present	10	no			FN
+sylph	tier3_d6331_control_run	D6331	basecalls	S. enterica	present	10	no			FN
+sylph	tier3_d6331_control_run	D6331	gpu_basecalls	S. enterica	present	10	no			FN
+RawHash2	tier2_d6322_whole_run	D6322	signal	A. baumannii	absent		yes	15328	0.449	FP
+RawHash2	tier2_d6322_whole_run	D6322	signal	Enterobacter	absent		yes	243	0.0129	FP
+RawHash2	tier2_d6322_whole_run	D6322	signal	E. faecium	absent		yes	6687	0.2014	FP
+RawHash2	tier2_d6322_whole_run	D6322	signal	K. pneumoniae	absent		yes	361	0.0172	FP
+RawHash2	tier2_d6322_whole_run	D6322	signal	C. neoformans	absent		yes	1933	0.0696	FP
+RawHash2	tier2_d6322_whole_run	D6322	signal	M. tuberculosis	absent		yes	27950	0.8069	FP
+RawHash2	tier2_d6322_whole_run	D6322	signal	N. gonorrhoeae	absent		yes	33779	0.9733	FP
+RawHash2	tier2_d6322_whole_run	D6322	signal	S. pyogenes	absent		yes	71623	2.0396	FP
+RawHash2	tier2_d6322_whole_run	D6322	signal	S. agalactiae	absent		yes	5706	0.1753	FP
+RawHash2	tier2_d6322_whole_run	D6322	signal	S. pneumoniae	absent		yes	3469	0.1124	FP
+RawHash2	tier2_d6322_whole_run	D6322	signal	H. influenzae	absent		yes	11164	0.3305	FP
+RawHash2	tier2_d6322_whole_run	D6322	signal	C. difficile	absent		yes	11356	0.336	FP
+RawHash2	tier2_d6322_whole_run	D6322	signal	C. jejuni	absent		yes	7358	0.2206	FP
+RawHash2	tier2_d6322_whole_run	D6322	signal	B. pertussis	absent		yes	11855	0.3497	FP
+RawHash2	tier2_d6322_whole_run	D6322	signal	M. genitalium	absent		yes	6923	0.2085	FP
+RawHash2	tier2_d6322_whole_run	D6322	signal	C. auris	absent		yes	3652	0.1176	FP
+RawHash2	tier2_d6322_whole_run	D6322	signal	C. albicans	absent		yes	1328	0.0519	FP
+RawHash2	tier2_d6322_whole_run	D6322	signal	A. fumigatus	absent		yes	2103	0.074	FP
+Sigmap	tier2_d6322_whole_run	D6322	signal	A. baumannii	absent		yes	8075	0.2422	FP
+Sigmap	tier2_d6322_whole_run	D6322	signal	Enterobacter	absent		yes	61	0.0058	FP
+Sigmap	tier2_d6322_whole_run	D6322	signal	E. faecium	absent		yes	3743	0.1201	FP
+Sigmap	tier2_d6322_whole_run	D6322	signal	K. pneumoniae	absent		yes	4544	0.1424	FP
+Sigmap	tier2_d6322_whole_run	D6322	signal	C. neoformans	absent		yes	148	0.0058	FP
+Sigmap	tier2_d6322_whole_run	D6322	signal	M. tuberculosis	absent		yes	4288	0.135	FP
+Sigmap	tier2_d6322_whole_run	D6322	signal	N. gonorrhoeae	absent		yes	16608	0.4851	FP
+Sigmap	tier2_d6322_whole_run	D6322	signal	S. pyogenes	absent		yes	5126	0.1588	FP
+Sigmap	tier2_d6322_whole_run	D6322	signal	S. agalactiae	absent		yes	1795	0.0656	FP
+Sigmap	tier2_d6322_whole_run	D6322	signal	S. pneumoniae	absent		yes	3495	0.1133	FP
+Sigmap	tier2_d6322_whole_run	D6322	signal	H. influenzae	absent		yes	59432	1.6972	FP
+Sigmap	tier2_d6322_whole_run	D6322	signal	C. difficile	absent		yes	246	0.0129	FP
+Sigmap	tier2_d6322_whole_run	D6322	signal	C. jejuni	absent		yes	5202	0.1607	FP
+Sigmap	tier2_d6322_whole_run	D6322	signal	B. pertussis	absent		yes	23540	0.6824	FP
+Sigmap	tier2_d6322_whole_run	D6322	signal	M. genitalium	absent		yes	36985	1.0643	FP
+Sigmap	tier2_d6322_whole_run	D6322	signal	C. auris	absent		yes	1624	0.0609	FP
+Sigmap	tier2_d6322_whole_run	D6322	signal	C. albicans	absent		yes	1417	0.055	FP
+Sigmap	tier2_d6322_whole_run	D6322	signal	A. fumigatus	absent		yes	120	0.0058	FP
+Kraken2	tier2_d6322_whole_run	D6322	source	A. baumannii	absent		yes			FP
+Kraken2	tier2_d6322_whole_run	D6322	source	Enterobacter	absent		yes			FP
+Kraken2	tier2_d6322_whole_run	D6322	source	E. faecium	absent		yes			FP
+Kraken2	tier2_d6322_whole_run	D6322	source	K. pneumoniae	absent		yes			FP
+Kraken2	tier2_d6322_whole_run	D6322	source	C. neoformans	absent		yes			FP
+Kraken2	tier2_d6322_whole_run	D6322	source	N. gonorrhoeae	absent		yes			FP
+Kraken2	tier2_d6322_whole_run	D6322	source	S. pyogenes	absent		yes			FP
+Kraken2	tier2_d6322_whole_run	D6322	source	S. agalactiae	absent		yes			FP
+Kraken2	tier2_d6322_whole_run	D6322	source	S. pneumoniae	absent		yes			FP
+Kraken2	tier2_d6322_whole_run	D6322	source	H. influenzae	absent		yes			FP
+Kraken2	tier2_d6322_whole_run	D6322	source	C. difficile	absent		yes			FP
+Kraken2	tier2_d6322_whole_run	D6322	source	C. jejuni	absent		yes			FP
+Kraken2	tier2_d6322_whole_run	D6322	source	C. auris	absent		yes			FP
+Kraken2	tier2_d6322_whole_run	D6322	source	C. albicans	absent		yes			FP
+Kraken2	tier2_d6322_whole_run	D6322	source	A. fumigatus	absent		yes			FP
+Kraken2	tier2_d6322_whole_run	D6322	basecalls	A. baumannii	absent		yes	93486	2.6736	FP
+Kraken2	tier2_d6322_whole_run	D6322	basecalls	Enterobacter	absent		yes	3565	0.1153	FP
+Kraken2	tier2_d6322_whole_run	D6322	basecalls	E. faecium	absent		yes	11629	0.3436	FP
+Kraken2	tier2_d6322_whole_run	D6322	basecalls	K. pneumoniae	absent		yes	23144	0.6705	FP
+Kraken2	tier2_d6322_whole_run	D6322	basecalls	C. neoformans	absent		yes	193629	5.5868	FP
+Kraken2	tier2_d6322_whole_run	D6322	basecalls	M. tuberculosis	absent		yes	89395	2.5547	FP
+Kraken2	tier2_d6322_whole_run	D6322	basecalls	S. pyogenes	absent		yes	227708	6.6292	FP
+Kraken2	tier2_d6322_whole_run	D6322	basecalls	S. agalactiae	absent		yes	36297	1.0448	FP
+Kraken2	tier2_d6322_whole_run	D6322	basecalls	H. influenzae	absent		yes	588923	20.1424	FP
+Kraken2	tier2_d6322_whole_run	D6322	basecalls	C. difficile	absent		yes	147606	4.2403	FP
+Kraken2	tier2_d6322_whole_run	D6322	basecalls	C. jejuni	absent		yes	115844	3.3159	FP
+Kraken2	tier2_d6322_whole_run	D6322	basecalls	M. genitalium	absent		yes	200890	5.8127	FP
+Kraken2	tier2_d6322_whole_run	D6322	basecalls	C. auris	absent		yes	2639	0.0897	FP
+Kraken2	tier2_d6322_whole_run	D6322	basecalls	C. albicans	absent		yes	89344	2.5534	FP
+Kraken2	tier2_d6322_whole_run	D6322	basecalls	A. fumigatus	absent		yes	345580	10.4165	FP
+Kraken2	tier2_d6322_whole_run	D6322	gpu_basecalls	A. baumannii	absent		yes	131793	3.7793	FP
+Kraken2	tier2_d6322_whole_run	D6322	gpu_basecalls	Enterobacter	absent		yes	581	0.027	FP
+Kraken2	tier2_d6322_whole_run	D6322	gpu_basecalls	E. faecium	absent		yes	6241	0.19	FP
+Kraken2	tier2_d6322_whole_run	D6322	gpu_basecalls	K. pneumoniae	absent		yes	15759	0.461	FP
+Kraken2	tier2_d6322_whole_run	D6322	gpu_basecalls	C. neoformans	absent		yes	69239	1.9721	FP
+Kraken2	tier2_d6322_whole_run	D6322	gpu_basecalls	S. pyogenes	absent		yes	464614	14.7574	FP
+Kraken2	tier2_d6322_whole_run	D6322	gpu_basecalls	S. agalactiae	absent		yes	32812	0.9456	FP
+Kraken2	tier2_d6322_whole_run	D6322	gpu_basecalls	S. pneumoniae	absent		yes	168931	4.8569	FP
+Kraken2	tier2_d6322_whole_run	D6322	gpu_basecalls	H. influenzae	absent		yes	724508	28.8309	FP
+Kraken2	tier2_d6322_whole_run	D6322	gpu_basecalls	C. difficile	absent		yes	113762	3.2575	FP
+Kraken2	tier2_d6322_whole_run	D6322	gpu_basecalls	C. jejuni	absent		yes	94092	2.6914	FP
+Kraken2	tier2_d6322_whole_run	D6322	gpu_basecalls	C. auris	absent		yes	8949	0.2668	FP
+Kraken2	tier2_d6322_whole_run	D6322	gpu_basecalls	C. albicans	absent		yes	244112	7.136	FP
+Kraken2	tier2_d6322_whole_run	D6322	gpu_basecalls	A. fumigatus	absent		yes	16304	0.4769	FP
+Centrifuger	tier2_d6322_whole_run	D6322	source	A. baumannii	absent		yes			FP
+Centrifuger	tier2_d6322_whole_run	D6322	source	Enterobacter	absent		yes			FP
+Centrifuger	tier2_d6322_whole_run	D6322	source	E. faecium	absent		yes			FP
+Centrifuger	tier2_d6322_whole_run	D6322	source	K. pneumoniae	absent		yes			FP
+Centrifuger	tier2_d6322_whole_run	D6322	source	C. neoformans	absent		yes			FP
+Centrifuger	tier2_d6322_whole_run	D6322	source	M. tuberculosis	absent		yes			FP
+Centrifuger	tier2_d6322_whole_run	D6322	source	N. gonorrhoeae	absent		yes			FP
+Centrifuger	tier2_d6322_whole_run	D6322	source	S. pyogenes	absent		yes			FP
+Centrifuger	tier2_d6322_whole_run	D6322	source	S. agalactiae	absent		yes			FP
+Centrifuger	tier2_d6322_whole_run	D6322	source	S. pneumoniae	absent		yes			FP
+Centrifuger	tier2_d6322_whole_run	D6322	source	H. influenzae	absent		yes			FP
+Centrifuger	tier2_d6322_whole_run	D6322	source	C. difficile	absent		yes			FP
+Centrifuger	tier2_d6322_whole_run	D6322	source	C. jejuni	absent		yes			FP
+Centrifuger	tier2_d6322_whole_run	D6322	source	B. pertussis	absent		yes			FP
+Centrifuger	tier2_d6322_whole_run	D6322	source	M. genitalium	absent		yes			FP
+Centrifuger	tier2_d6322_whole_run	D6322	source	C. auris	absent		yes			FP
+Centrifuger	tier2_d6322_whole_run	D6322	source	C. albicans	absent		yes			FP
+Centrifuger	tier2_d6322_whole_run	D6322	source	A. fumigatus	absent		yes			FP
+Centrifuger	tier2_d6322_whole_run	D6322	basecalls	A. baumannii	absent		yes	3156	0.1041	FP
+Centrifuger	tier2_d6322_whole_run	D6322	basecalls	Enterobacter	absent		yes	5733	0.176	FP
+Centrifuger	tier2_d6322_whole_run	D6322	basecalls	E. faecium	absent		yes	7072	0.2125	FP
+Centrifuger	tier2_d6322_whole_run	D6322	basecalls	K. pneumoniae	absent		yes	10234	0.3032	FP
+Centrifuger	tier2_d6322_whole_run	D6322	basecalls	C. neoformans	absent		yes	234716	6.8446	FP
+Centrifuger	tier2_d6322_whole_run	D6322	basecalls	M. tuberculosis	absent		yes	5389	0.1662	FP
+Centrifuger	tier2_d6322_whole_run	D6322	basecalls	N. gonorrhoeae	absent		yes	110132	3.1559	FP
+Centrifuger	tier2_d6322_whole_run	D6322	basecalls	S. pyogenes	absent		yes	80480	2.2949	FP
+Centrifuger	tier2_d6322_whole_run	D6322	basecalls	S. agalactiae	absent		yes	177	0.0107	FP
+Centrifuger	tier2_d6322_whole_run	D6322	basecalls	S. pneumoniae	absent		yes	93252	2.6667	FP
+Centrifuger	tier2_d6322_whole_run	D6322	basecalls	H. influenzae	absent		yes	55059	1.576	FP
+Centrifuger	tier2_d6322_whole_run	D6322	basecalls	C. difficile	absent		yes	37584	1.0818	FP
+Centrifuger	tier2_d6322_whole_run	D6322	basecalls	C. jejuni	absent		yes	38213	1.0992	FP
+Centrifuger	tier2_d6322_whole_run	D6322	basecalls	B. pertussis	absent		yes	113252	3.2429	FP
+Centrifuger	tier2_d6322_whole_run	D6322	basecalls	M. genitalium	absent		yes	709983	27.634	FP
+Centrifuger	tier2_d6322_whole_run	D6322	basecalls	C. auris	absent		yes	71443	2.0345	FP
+Centrifuger	tier2_d6322_whole_run	D6322	basecalls	C. albicans	absent		yes	280534	8.2645	FP
+Centrifuger	tier2_d6322_whole_run	D6322	basecalls	A. fumigatus	absent		yes	9699	0.2876	FP
+Centrifuger	tier2_d6322_whole_run	D6322	gpu_basecalls	A. baumannii	absent		yes	12357	0.365	FP
+Centrifuger	tier2_d6322_whole_run	D6322	gpu_basecalls	Enterobacter	absent		yes	13506	0.396	FP
+Centrifuger	tier2_d6322_whole_run	D6322	gpu_basecalls	E. faecium	absent		yes	34516	0.9932	FP
+Centrifuger	tier2_d6322_whole_run	D6322	gpu_basecalls	K. pneumoniae	absent		yes	6964	0.2096	FP
+Centrifuger	tier2_d6322_whole_run	D6322	gpu_basecalls	C. neoformans	absent		yes	374616	11.4297	FP
+Centrifuger	tier2_d6322_whole_run	D6322	gpu_basecalls	M. tuberculosis	absent		yes	2392	0.0826	FP
+Centrifuger	tier2_d6322_whole_run	D6322	gpu_basecalls	N. gonorrhoeae	absent		yes	41141	1.1825	FP
+Centrifuger	tier2_d6322_whole_run	D6322	gpu_basecalls	S. pyogenes	absent		yes	227708	6.6292	FP
+Centrifuger	tier2_d6322_whole_run	D6322	gpu_basecalls	S. agalactiae	absent		yes	177	0.0107	FP
+Centrifuger	tier2_d6322_whole_run	D6322	gpu_basecalls	S. pneumoniae	absent		yes	93252	2.6667	FP
+Centrifuger	tier2_d6322_whole_run	D6322	gpu_basecalls	H. influenzae	absent		yes	12940	0.3803	FP
+Centrifuger	tier2_d6322_whole_run	D6322	gpu_basecalls	C. difficile	absent		yes	59950	1.7108	FP
+Centrifuger	tier2_d6322_whole_run	D6322	gpu_basecalls	C. jejuni	absent		yes	80549	2.2969	FP
+Centrifuger	tier2_d6322_whole_run	D6322	gpu_basecalls	B. pertussis	absent		yes	436291	13.6582	FP
+Centrifuger	tier2_d6322_whole_run	D6322	gpu_basecalls	C. auris	absent		yes	157762	4.541	FP
+Centrifuger	tier2_d6322_whole_run	D6322	gpu_basecalls	C. albicans	absent		yes	280888	8.2749	FP
+Centrifuger	tier2_d6322_whole_run	D6322	gpu_basecalls	A. fumigatus	absent		yes	444756	13.9809	FP
+onsight	tier4_zymo_log	Log	signal	S. aureus	present	2	no			FN
+onsight	tier4_zymo_log	Log	signal	C. neoformans	present	27	no			FN
+RawHash2	tier4_zymo_log	Log	signal	A. baumannii	absent		yes	8929	0.0947	FP
+RawHash2	tier4_zymo_log	Log	signal	Enterobacter	absent		yes	565	0.0112	FP
+RawHash2	tier4_zymo_log	Log	signal	E. faecium	absent		yes	171540	1.3464	FP
+RawHash2	tier4_zymo_log	Log	signal	K. pneumoniae	absent		yes	647	0.0155	FP
+RawHash2	tier4_zymo_log	Log	signal	M. tuberculosis	absent		yes	2467	0.0368	FP
+RawHash2	tier4_zymo_log	Log	signal	N. gonorrhoeae	absent		yes	15825	0.1533	FP
+RawHash2	tier4_zymo_log	Log	signal	S. pyogenes	absent		yes	15311	0.1491	FP
+RawHash2	tier4_zymo_log	Log	signal	S. agalactiae	absent		yes	44937	0.3879	FP
+RawHash2	tier4_zymo_log	Log	signal	S. pneumoniae	absent		yes	160886	1.2677	FP
+RawHash2	tier4_zymo_log	Log	signal	H. influenzae	absent		yes	141099	1.1202	FP
+RawHash2	tier4_zymo_log	Log	signal	C. difficile	absent		yes	345	0.0101	FP
+RawHash2	tier4_zymo_log	Log	signal	C. jejuni	absent		yes	1403	0.0271	FP
+RawHash2	tier4_zymo_log	Log	signal	B. pertussis	absent		yes	19167	0.181	FP
+RawHash2	tier4_zymo_log	Log	signal	M. genitalium	absent		yes	261061	2.0152	FP
+RawHash2	tier4_zymo_log	Log	signal	C. auris	absent		yes	30643	0.2751	FP
+RawHash2	tier4_zymo_log	Log	signal	C. albicans	absent		yes	407	0.0111	FP
+RawHash2	tier4_zymo_log	Log	signal	A. fumigatus	absent		yes	876	0.0169	FP
+Sigmap	tier4_zymo_log	Log	signal	A. baumannii	absent		yes	317	0.0087	FP
+Sigmap	tier4_zymo_log	Log	signal	Enterobacter	absent		yes	34	0.0042	FP
+Sigmap	tier4_zymo_log	Log	signal	E. faecium	absent		yes	1842	0.0312	FP
+Sigmap	tier4_zymo_log	Log	signal	K. pneumoniae	absent		yes	50902	0.4346	FP
+Sigmap	tier4_zymo_log	Log	signal	M. tuberculosis	absent		yes	43831	0.3791	FP
+Sigmap	tier4_zymo_log	Log	signal	N. gonorrhoeae	absent		yes	1155	0.0227	FP
+Sigmap	tier4_zymo_log	Log	signal	S. pyogenes	absent		yes	12539	0.1259	FP
+Sigmap	tier4_zymo_log	Log	signal	S. agalactiae	absent		yes	1189	0.0227	FP
+Sigmap	tier4_zymo_log	Log	signal	S. pneumoniae	absent		yes	34731	0.3077	FP
+Sigmap	tier4_zymo_log	Log	signal	H. influenzae	absent		yes	10851	0.1114	FP
+Sigmap	tier4_zymo_log	Log	signal	C. difficile	absent		yes	337	0.0099	FP
+Sigmap	tier4_zymo_log	Log	signal	C. jejuni	absent		yes	6916	0.0772	FP
+Sigmap	tier4_zymo_log	Log	signal	B. pertussis	absent		yes	1793	0.0307	FP
+Sigmap	tier4_zymo_log	Log	signal	M. genitalium	absent		yes	65420	0.5472	FP
+Sigmap	tier4_zymo_log	Log	signal	C. auris	absent		yes	266	0.0055	FP
+Sigmap	tier4_zymo_log	Log	signal	C. albicans	absent		yes	610	0.0112	FP
+Sigmap	tier4_zymo_log	Log	signal	A. fumigatus	absent		yes	355	0.0103	FP
+Kraken2	tier4_zymo_log	Log	source	A. baumannii	absent		yes	175819	1.3783	FP
+Kraken2	tier4_zymo_log	Log	source	Enterobacter	absent		yes	5274	0.0625	FP
+Kraken2	tier4_zymo_log	Log	source	E. faecium	absent		yes	713	0.0166	FP
+Kraken2	tier4_zymo_log	Log	source	K. pneumoniae	absent		yes	198946	1.5588	FP
+Kraken2	tier4_zymo_log	Log	source	M. tuberculosis	absent		yes	1246461	9.5106	FP
+Kraken2	tier4_zymo_log	Log	source	S. pyogenes	absent		yes	420474	3.2	FP
+Kraken2	tier4_zymo_log	Log	source	S. agalactiae	absent		yes	12501	0.1257	FP
+Kraken2	tier4_zymo_log	Log	source	S. pneumoniae	absent		yes	273176	2.1042	FP
+Kraken2	tier4_zymo_log	Log	source	H. influenzae	absent		yes	331074	2.5288	FP
+Kraken2	tier4_zymo_log	Log	source	C. difficile	absent		yes	85675	0.7027	FP
+Kraken2	tier4_zymo_log	Log	source	C. jejuni	absent		yes	111234	0.8958	FP
+Kraken2	tier4_zymo_log	Log	source	B. pertussis	absent		yes	3611031	33.8429	FP
+Kraken2	tier4_zymo_log	Log	source	M. genitalium	absent		yes	158174	1.2475	FP
+Kraken2	tier4_zymo_log	Log	source	C. auris	absent		yes	4586	0.0563	FP
+Kraken2	tier4_zymo_log	Log	source	C. albicans	absent		yes	246697	1.9098	FP
+Kraken2	tier4_zymo_log	Log	source	A. fumigatus	absent		yes	309752	2.3712	FP
+Kraken2	tier4_zymo_log	Log	basecalls	A. baumannii	absent		yes	257684	1.9901	FP
+Kraken2	tier4_zymo_log	Log	basecalls	Enterobacter	absent		yes	60428	0.509	FP
+Kraken2	tier4_zymo_log	Log	basecalls	E. faecium	absent		yes	1290	0.0227	FP
+Kraken2	tier4_zymo_log	Log	basecalls	K. pneumoniae	absent		yes	38541	0.3376	FP
+Kraken2	tier4_zymo_log	Log	basecalls	M. tuberculosis	absent		yes	997399	7.6047	FP
+Kraken2	tier4_zymo_log	Log	basecalls	S. pyogenes	absent		yes	359538	2.7386	FP
+Kraken2	tier4_zymo_log	Log	basecalls	S. agalactiae	absent		yes	12501	0.1257	FP
+Kraken2	tier4_zymo_log	Log	basecalls	S. pneumoniae	absent		yes	330120	2.5218	FP
+Kraken2	tier4_zymo_log	Log	basecalls	H. influenzae	absent		yes	348452	2.6567	FP
+Kraken2	tier4_zymo_log	Log	basecalls	C. difficile	absent		yes	74495	0.618	FP
+Kraken2	tier4_zymo_log	Log	basecalls	C. jejuni	absent		yes	307928	2.3578	FP
+Kraken2	tier4_zymo_log	Log	basecalls	B. pertussis	absent		yes	1481232	11.3541	FP
+Kraken2	tier4_zymo_log	Log	basecalls	M. genitalium	absent		yes	2120555	16.5787	FP
+Kraken2	tier4_zymo_log	Log	basecalls	C. auris	absent		yes	4586	0.0563	FP
+Kraken2	tier4_zymo_log	Log	basecalls	C. albicans	absent		yes	234871	1.8235	FP
+Kraken2	tier4_zymo_log	Log	basecalls	A. fumigatus	absent		yes	179784	1.4075	FP
+Kraken2	tier4_zymo_log	Log	gpu_basecalls	A. baumannii	absent		yes	62622	0.5259	FP
+Kraken2	tier4_zymo_log	Log	gpu_basecalls	Enterobacter	absent		yes	11313	0.1154	FP
+Kraken2	tier4_zymo_log	Log	gpu_basecalls	E. faecium	absent		yes	1290	0.0227	FP
+Kraken2	tier4_zymo_log	Log	gpu_basecalls	K. pneumoniae	absent		yes	264891	2.0432	FP
+Kraken2	tier4_zymo_log	Log	gpu_basecalls	M. tuberculosis	absent		yes	1938516	15.0528	FP
+Kraken2	tier4_zymo_log	Log	gpu_basecalls	N. gonorrhoeae	absent		yes	643905	4.8949	FP
+Kraken2	tier4_zymo_log	Log	gpu_basecalls	S. pyogenes	absent		yes	38280	0.3357	FP
+Kraken2	tier4_zymo_log	Log	gpu_basecalls	S. agalactiae	absent		yes	12501	0.1257	FP
+Kraken2	tier4_zymo_log	Log	gpu_basecalls	S. pneumoniae	absent		yes	1333074	10.1808	FP
+Kraken2	tier4_zymo_log	Log	gpu_basecalls	H. influenzae	absent		yes	43524	0.3769	FP
+Kraken2	tier4_zymo_log	Log	gpu_basecalls	C. difficile	absent		yes	27791	0.2523	FP
+Kraken2	tier4_zymo_log	Log	gpu_basecalls	C. jejuni	absent		yes	257876	1.9917	FP
+Kraken2	tier4_zymo_log	Log	gpu_basecalls	C. auris	absent		yes	4586	0.0563	FP
+Kraken2	tier4_zymo_log	Log	gpu_basecalls	C. albicans	absent		yes	688647	5.2303	FP
+Kraken2	tier4_zymo_log	Log	gpu_basecalls	A. fumigatus	absent		yes	248755	1.925	FP
+Centrifuger	tier4_zymo_log	Log	source	A. baumannii	absent		yes	191165	1.4934	FP
+Centrifuger	tier4_zymo_log	Log	source	Enterobacter	absent		yes	1066	0.0226	FP
+Centrifuger	tier4_zymo_log	Log	source	E. faecium	absent		yes	5317	0.0629	FP
+Centrifuger	tier4_zymo_log	Log	source	K. pneumoniae	absent		yes	47285	0.4066	FP
+Centrifuger	tier4_zymo_log	Log	source	M. tuberculosis	absent		yes	495299	3.766	FP
+Centrifuger	tier4_zymo_log	Log	source	N. gonorrhoeae	absent		yes	212537	1.659	FP
+Centrifuger	tier4_zymo_log	Log	source	S. pyogenes	absent		yes	134553	1.0706	FP
+Centrifuger	tier4_zymo_log	Log	source	S. agalactiae	absent		yes	195027	1.5223	FP
+Centrifuger	tier4_zymo_log	Log	source	S. pneumoniae	absent		yes	220594	1.7183	FP
+Centrifuger	tier4_zymo_log	Log	source	H. influenzae	absent		yes	103954	0.8412	FP
+Centrifuger	tier4_zymo_log	Log	source	C. difficile	absent		yes	1045	0.0223	FP
+Centrifuger	tier4_zymo_log	Log	source	C. jejuni	absent		yes	218636	1.7037	FP
+Centrifuger	tier4_zymo_log	Log	source	B. pertussis	absent		yes	493513	3.7524	FP
+Centrifuger	tier4_zymo_log	Log	source	M. genitalium	absent		yes	1516596	11.6439	FP
+Centrifuger	tier4_zymo_log	Log	source	C. auris	absent		yes	258283	1.9948	FP
+Centrifuger	tier4_zymo_log	Log	source	C. albicans	absent		yes	198307	1.5541	FP
+Centrifuger	tier4_zymo_log	Log	source	A. fumigatus	absent		yes	157675	1.2439	FP
+Centrifuger	tier4_zymo_log	Log	basecalls	A. baumannii	absent		yes	4445	0.0549	FP
+Centrifuger	tier4_zymo_log	Log	basecalls	Enterobacter	absent		yes	20775	0.1942	FP
+Centrifuger	tier4_zymo_log	Log	basecalls	E. faecium	absent		yes	11510	0.1172	FP
+Centrifuger	tier4_zymo_log	Log	basecalls	K. pneumoniae	absent		yes	4394	0.0545	FP
+Centrifuger	tier4_zymo_log	Log	basecalls	M. tuberculosis	absent		yes	7983	0.0864	FP
+Centrifuger	tier4_zymo_log	Log	basecalls	N. gonorrhoeae	absent		yes	295940	2.27	FP
+Centrifuger	tier4_zymo_log	Log	basecalls	S. pyogenes	absent		yes	32808	0.2927	FP
+Centrifuger	tier4_zymo_log	Log	basecalls	S. agalactiae	absent		yes	53475	0.4546	FP
+Centrifuger	tier4_zymo_log	Log	basecalls	S. pneumoniae	absent		yes	204421	1.599	FP
+Centrifuger	tier4_zymo_log	Log	basecalls	H. influenzae	absent		yes	84295	0.6921	FP
+Centrifuger	tier4_zymo_log	Log	basecalls	C. difficile	absent		yes	151952	1.2016	FP
+Centrifuger	tier4_zymo_log	Log	basecalls	C. jejuni	absent		yes	202925	1.5882	FP
+Centrifuger	tier4_zymo_log	Log	basecalls	B. pertussis	absent		yes	605350	4.6062	FP
+Centrifuger	tier4_zymo_log	Log	basecalls	M. genitalium	absent		yes	1116148	8.5053	FP
+Centrifuger	tier4_zymo_log	Log	basecalls	C. auris	absent		yes	662825	5.0362	FP
+Centrifuger	tier4_zymo_log	Log	basecalls	C. albicans	absent		yes	285412	2.1933	FP
+Centrifuger	tier4_zymo_log	Log	basecalls	A. fumigatus	absent		yes	352359	2.685	FP
+Centrifuger	tier4_zymo_log	Log	gpu_basecalls	A. baumannii	absent		yes	4445	0.0549	FP
+Centrifuger	tier4_zymo_log	Log	gpu_basecalls	Enterobacter	absent		yes	36501	0.3219	FP
+Centrifuger	tier4_zymo_log	Log	gpu_basecalls	E. faecium	absent		yes	49799	0.4261	FP
+Centrifuger	tier4_zymo_log	Log	gpu_basecalls	K. pneumoniae	absent		yes	4394	0.0545	FP
+Centrifuger	tier4_zymo_log	Log	gpu_basecalls	M. tuberculosis	absent		yes	15066	0.1469	FP
+Centrifuger	tier4_zymo_log	Log	gpu_basecalls	N. gonorrhoeae	absent		yes	48322	0.4146	FP
+Centrifuger	tier4_zymo_log	Log	gpu_basecalls	S. pyogenes	absent		yes	261717	2.0201	FP
+Centrifuger	tier4_zymo_log	Log	gpu_basecalls	S. agalactiae	absent		yes	5501	0.0645	FP
+Centrifuger	tier4_zymo_log	Log	gpu_basecalls	S. pneumoniae	absent		yes	259809	2.0062	FP
+Centrifuger	tier4_zymo_log	Log	gpu_basecalls	H. influenzae	absent		yes	127311	1.0161	FP
+Centrifuger	tier4_zymo_log	Log	gpu_basecalls	C. difficile	absent		yes	79700	0.6576	FP
+Centrifuger	tier4_zymo_log	Log	gpu_basecalls	C. jejuni	absent		yes	203574	1.593	FP
+Centrifuger	tier4_zymo_log	Log	gpu_basecalls	B. pertussis	absent		yes	1490279	11.428	FP
+Centrifuger	tier4_zymo_log	Log	gpu_basecalls	M. genitalium	absent		yes	196126	1.5293	FP
+Centrifuger	tier4_zymo_log	Log	gpu_basecalls	C. auris	absent		yes	229467	1.7834	FP
+Centrifuger	tier4_zymo_log	Log	gpu_basecalls	C. albicans	absent		yes	129780	1.0348	FP
+Centrifuger	tier4_zymo_log	Log	gpu_basecalls	A. fumigatus	absent		yes	209129	1.6337	FP
+sylph	tier4_zymo_log	Log	source	S. aureus	present	2	no			FN
+sylph	tier4_zymo_log	Log	source	E. faecalis	present	31	no			FN
+sylph	tier4_zymo_log	Log	source	C. neoformans	present	27	no			FN
+sylph	tier4_zymo_log	Log	basecalls	S. aureus	present	2	no			FN
+sylph	tier4_zymo_log	Log	basecalls	C. neoformans	present	27	no			FN
+sylph	tier4_zymo_log	Log	gpu_basecalls	S. aureus	present	2	no			FN
+sylph	tier4_zymo_log	Log	gpu_basecalls	C. neoformans	present	27	no			FN

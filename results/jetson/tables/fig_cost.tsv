@@ -1,0 +1,9 @@
+pipeline	source	dataset	label	sequencing_h	samples	wall_h	speed	samples_per_s	cpu_h	process_peak_gb	measured_h	copy_h	mean_power_w	peak_power_w	energy_above_idle_wh	board_peak_gb	mean_busy_cores	mean_gpu_pct	max_temp_c	dorado_wall_h	dorado_cpu_h	dorado_peak_gb	dorado_samples_per_s	run	sylph_steps_beside_dorado	sylph_peak_beside_dorado_gb	last_profile_peak_gb	lowest_available_gb	memory_stop	all_reads_profile
+onsight	board	d6331_r9	D6331 R9.4.1	0.994	4902932940	0.11	9.07	12426645	0.51	2.32	0.109	0.0	9.449	9.92	0.36	3.1	4.71	0.0	55.4											
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	0.994	4902932940	0.178	5.59	7660833			0.169	0.0	19.683	22.18	2.29	6.29	1.88	98.2	67.4	0.17	0.11	4.26	8011067	together-run-order/d6331_r9	7	3.08	3.08	0.91		board
+onsight	board	d6322	D6322 R9.4.1	48.0	133261453248	3.015	15.92	12278767	13.77	2.26	2.993	0.0	9.42	9.9	9.85	2.9	4.64	0.0	55.7											
+Dorado + sylph	board	d6322	D6322 R9.4.1	48.0	133261453248	4.674	10.27	7919031			4.569	0.0	18.618	21.79	57.05	6.7	0.87	98.6	68.4	4.598	3.3	6.25	8051565	together-run-order/d6322	9	3.68	4.21	0.55		board
+onsight	board	zymo_log	D6310 R9.4.1	46.75	180158933638	3.73	12.53	13417661	18.65	2.27	3.701	0.0	9.594	9.9	12.82	2.86	5.08	0.0	55.6											
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	46.75	180158933638	6.71	6.97	7457836			6.572	0.0	18.534	21.6	81.51	5.91	0.89	98.4	67.8	6.614	5.11	5.49	7565888	together-run-order/zymo_log	11	3.58	4.12	1.36		board
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	71.999	326519802898	8.908	8.08	10182107	46.06	3.05	8.84	0.0	9.877	10.34	33.12	3.75	5.25	0.0	56.6											
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	71.999	326519802898	8.663	8.31	10470076			8.468	0.696	18.154	20.94	101.83	6.08	0.48	98.4	66.8	8.521	3.32	6.18	10643798	together-pathogen-surveillance/pathogen_surveillance_r10	13	4.02	5.08	1.21		board

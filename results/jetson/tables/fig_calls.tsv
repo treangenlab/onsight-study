@@ -1,0 +1,193 @@
+pipeline	source	dataset	label	target	expected	labelled_reads	called	result	first_call_read	first_call_hours	x86_called	x86_first_call_read	note	sylph_ani	sylph_abundance
+onsight	board	d6331_r9	D6331 R9.4.1	A. baumannii	absent		no	TN			no				
+onsight	board	d6331_r9	D6331 R9.4.1	Enterobacter	absent		no	TN			no				
+onsight	board	d6331_r9	D6331 R9.4.1	E. faecium	absent		no	TN			no				
+onsight	board	d6331_r9	D6331 R9.4.1	K. pneumoniae	absent		no	TN			no				
+onsight	board	d6331_r9	D6331 R9.4.1	P. aeruginosa	absent		no	TN			no				
+onsight	board	d6331_r9	D6331 R9.4.1	S. aureus	absent		no	TN			no				
+onsight	board	d6331_r9	D6331 R9.4.1	L. monocytogenes	absent		no	TN			no				
+onsight	board	d6331_r9	D6331 R9.4.1	E. coli	present	8737	yes	TP	327	0.0182	yes	327			
+onsight	board	d6331_r9	D6331 R9.4.1	S. enterica	present	10	yes	TP	77276	0.7337	yes	77276			
+onsight	board	d6331_r9	D6331 R9.4.1	E. faecalis	absent		no	TN			no				
+onsight	board	d6331_r9	D6331 R9.4.1	C. neoformans	absent		no	TN			no				
+onsight	board	d6331_r9	D6331 R9.4.1	M. tuberculosis	absent		no	TN			no				
+onsight	board	d6331_r9	D6331 R9.4.1	N. gonorrhoeae	absent		no	TN			no				
+onsight	board	d6331_r9	D6331 R9.4.1	S. pyogenes	absent		no	TN			no				
+onsight	board	d6331_r9	D6331 R9.4.1	S. agalactiae	absent		no	TN			no				
+onsight	board	d6331_r9	D6331 R9.4.1	S. pneumoniae	absent		no	TN			no				
+onsight	board	d6331_r9	D6331 R9.4.1	H. influenzae	absent		no	TN			no				
+onsight	board	d6331_r9	D6331 R9.4.1	C. difficile	present	909	yes	TP	3689	0.0581	yes	3689			
+onsight	board	d6331_r9	D6331 R9.4.1	C. jejuni	absent		no	TN			no				
+onsight	board	d6331_r9	D6331 R9.4.1	B. pertussis	absent		no	TN			no				
+onsight	board	d6331_r9	D6331 R9.4.1	M. genitalium	absent		no	TN			no				
+onsight	board	d6331_r9	D6331 R9.4.1	C. auris	absent		no	TN			no				
+onsight	board	d6331_r9	D6331 R9.4.1	C. albicans	present	445	yes	TP	1121	0.0313	yes	1121			
+onsight	board	d6331_r9	D6331 R9.4.1	A. fumigatus	absent		no	TN			no				
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	A. baumannii	absent		no	TN							
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	Enterobacter	absent		no	TN							
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	E. faecium	absent		no	TN							
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	K. pneumoniae	absent		no	TN							
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	P. aeruginosa	absent		no	TN							
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	S. aureus	absent		no	TN							
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	L. monocytogenes	absent		no	TN							
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	E. coli	present	8737	yes	TP						99.91	78.6552
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	S. enterica	present	10	no	FN							
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	E. faecalis	absent		no	TN							
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	C. neoformans	absent		no	TN							
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	M. tuberculosis	absent		no	TN							
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	N. gonorrhoeae	absent		no	TN							
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	S. pyogenes	absent		no	TN							
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	S. agalactiae	absent		no	TN							
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	S. pneumoniae	absent		no	TN							
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	H. influenzae	absent		no	TN							
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	C. difficile	present	909	yes	TP						99.99	11.0423
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	C. jejuni	absent		no	TN							
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	B. pertussis	absent		no	TN							
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	M. genitalium	absent		no	TN							
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	C. auris	absent		no	TN							
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	C. albicans	present	445	yes	TP						99.52	10.3025
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	A. fumigatus	absent		no	TN							
+onsight	board	d6322	D6322 R9.4.1	A. baumannii	absent		no	TN			no				
+onsight	board	d6322	D6322 R9.4.1	Enterobacter	absent		no	TN			no				
+onsight	board	d6322	D6322 R9.4.1	E. faecium	absent		no	TN			no				
+onsight	board	d6322	D6322 R9.4.1	K. pneumoniae	absent		no	TN			no				
+onsight	board	d6322	D6322 R9.4.1	P. aeruginosa	present		yes	TP	966	0.0417	yes	966			
+onsight	board	d6322	D6322 R9.4.1	S. aureus	present		yes	TP	34	0.0058	yes	34			
+onsight	board	d6322	D6322 R9.4.1	L. monocytogenes	present		yes	TP	13	0.0049	yes	13			
+onsight	board	d6322	D6322 R9.4.1	E. coli	present		yes	TP	163	0.0058	yes	163			
+onsight	board	d6322	D6322 R9.4.1	S. enterica	present		yes	TP	133	0.0058	yes	133			
+onsight	board	d6322	D6322 R9.4.1	E. faecalis	present		yes	TP	137	0.0058	yes	137			
+onsight	board	d6322	D6322 R9.4.1	C. neoformans	absent		no	TN			no				
+onsight	board	d6322	D6322 R9.4.1	M. tuberculosis	absent		no	TN			no				
+onsight	board	d6322	D6322 R9.4.1	N. gonorrhoeae	absent		no	TN			no				
+onsight	board	d6322	D6322 R9.4.1	S. pyogenes	absent		no	TN			no				
+onsight	board	d6322	D6322 R9.4.1	S. agalactiae	absent		no	TN			no				
+onsight	board	d6322	D6322 R9.4.1	S. pneumoniae	absent		no	TN			no				
+onsight	board	d6322	D6322 R9.4.1	H. influenzae	absent		no	TN			no				
+onsight	board	d6322	D6322 R9.4.1	C. difficile	absent		no	TN			no				
+onsight	board	d6322	D6322 R9.4.1	C. jejuni	absent		no	TN			no				
+onsight	board	d6322	D6322 R9.4.1	B. pertussis	absent		no	TN			no				
+onsight	board	d6322	D6322 R9.4.1	M. genitalium	absent		no	TN			no				
+onsight	board	d6322	D6322 R9.4.1	C. auris	absent		no	TN			no				
+onsight	board	d6322	D6322 R9.4.1	C. albicans	absent		no	TN			no				
+onsight	board	d6322	D6322 R9.4.1	A. fumigatus	absent		no	TN			no				
+Dorado + sylph	board	d6322	D6322 R9.4.1	A. baumannii	absent		no	TN							
+Dorado + sylph	board	d6322	D6322 R9.4.1	Enterobacter	absent		no	TN							
+Dorado + sylph	board	d6322	D6322 R9.4.1	E. faecium	absent		no	TN							
+Dorado + sylph	board	d6322	D6322 R9.4.1	K. pneumoniae	absent		no	TN							
+Dorado + sylph	board	d6322	D6322 R9.4.1	P. aeruginosa	present		yes	TP						100.0	10.4362
+Dorado + sylph	board	d6322	D6322 R9.4.1	S. aureus	present		yes	TP						100.0	25.4617
+Dorado + sylph	board	d6322	D6322 R9.4.1	L. monocytogenes	present		yes	TP						99.96	24.5463
+Dorado + sylph	board	d6322	D6322 R9.4.1	E. coli	present		yes	TP						99.95	13.7836
+Dorado + sylph	board	d6322	D6322 R9.4.1	S. enterica	present		yes	TP						100.0	11.2508
+Dorado + sylph	board	d6322	D6322 R9.4.1	E. faecalis	present		yes	TP						100.0	14.5214
+Dorado + sylph	board	d6322	D6322 R9.4.1	C. neoformans	absent		no	TN							
+Dorado + sylph	board	d6322	D6322 R9.4.1	M. tuberculosis	absent		no	TN							
+Dorado + sylph	board	d6322	D6322 R9.4.1	N. gonorrhoeae	absent		no	TN							
+Dorado + sylph	board	d6322	D6322 R9.4.1	S. pyogenes	absent		no	TN							
+Dorado + sylph	board	d6322	D6322 R9.4.1	S. agalactiae	absent		no	TN							
+Dorado + sylph	board	d6322	D6322 R9.4.1	S. pneumoniae	absent		no	TN							
+Dorado + sylph	board	d6322	D6322 R9.4.1	H. influenzae	absent		no	TN							
+Dorado + sylph	board	d6322	D6322 R9.4.1	C. difficile	absent		no	TN							
+Dorado + sylph	board	d6322	D6322 R9.4.1	C. jejuni	absent		no	TN							
+Dorado + sylph	board	d6322	D6322 R9.4.1	B. pertussis	absent		no	TN							
+Dorado + sylph	board	d6322	D6322 R9.4.1	M. genitalium	absent		no	TN							
+Dorado + sylph	board	d6322	D6322 R9.4.1	C. auris	absent		no	TN							
+Dorado + sylph	board	d6322	D6322 R9.4.1	C. albicans	absent		no	TN							
+Dorado + sylph	board	d6322	D6322 R9.4.1	A. fumigatus	absent		no	TN							
+onsight	board	zymo_log	D6310 R9.4.1	A. baumannii	absent		no	TN			no				
+onsight	board	zymo_log	D6310 R9.4.1	Enterobacter	absent		no	TN			no				
+onsight	board	zymo_log	D6310 R9.4.1	E. faecium	absent		no	TN			no				
+onsight	board	zymo_log	D6310 R9.4.1	K. pneumoniae	absent		no	TN			no				
+onsight	board	zymo_log	D6310 R9.4.1	P. aeruginosa	present	173742	yes	TP	1665	0.0295	yes	1665			
+onsight	board	zymo_log	D6310 R9.4.1	S. aureus	present	2	no	FN			no				
+onsight	board	zymo_log	D6310 R9.4.1	L. monocytogenes	present	3038373	yes	TP	9	0.0037	yes	9			
+onsight	board	zymo_log	D6310 R9.4.1	E. coli	present	1843	yes	TP	61519	0.5173	yes	61519			
+onsight	board	zymo_log	D6310 R9.4.1	S. enterica	present	1740	yes	TP	15602	0.1514	yes	15602			
+onsight	board	zymo_log	D6310 R9.4.1	E. faecalis	present	31	yes	TP	2889117	23.5844	yes	2889117			
+onsight	board	zymo_log	D6310 R9.4.1	C. neoformans	present	27	no	FN			no				
+onsight	board	zymo_log	D6310 R9.4.1	M. tuberculosis	absent		no	TN			no				
+onsight	board	zymo_log	D6310 R9.4.1	N. gonorrhoeae	absent		no	TN			no				
+onsight	board	zymo_log	D6310 R9.4.1	S. pyogenes	absent		no	TN			no				
+onsight	board	zymo_log	D6310 R9.4.1	S. agalactiae	absent		no	TN			no				
+onsight	board	zymo_log	D6310 R9.4.1	S. pneumoniae	absent		no	TN			no				
+onsight	board	zymo_log	D6310 R9.4.1	H. influenzae	absent		no	TN			no				
+onsight	board	zymo_log	D6310 R9.4.1	C. difficile	absent		no	TN			no				
+onsight	board	zymo_log	D6310 R9.4.1	C. jejuni	absent		no	TN			no				
+onsight	board	zymo_log	D6310 R9.4.1	B. pertussis	absent		no	TN			no				
+onsight	board	zymo_log	D6310 R9.4.1	M. genitalium	absent		no	TN			no				
+onsight	board	zymo_log	D6310 R9.4.1	C. auris	absent		no	TN			no				
+onsight	board	zymo_log	D6310 R9.4.1	C. albicans	absent		no	TN			no				
+onsight	board	zymo_log	D6310 R9.4.1	A. fumigatus	absent		no	TN			no				
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	A. baumannii	absent		no	TN							
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	Enterobacter	absent		no	TN							
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	E. faecium	absent		no	TN							
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	K. pneumoniae	absent		no	TN							
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	P. aeruginosa	present	173742	yes	TP						100.0	7.1939
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	S. aureus	present	2	no	FN							
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	L. monocytogenes	present	3038373	yes	TP						100.0	92.6328
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	E. coli	present	1843	yes	TP						99.67	0.0906
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	S. enterica	present	1740	yes	TP						99.77	0.0796
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	E. faecalis	present	31	yes	TP						96.52	0.0031
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	C. neoformans	present	27	no	FN							
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	M. tuberculosis	absent		no	TN							
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	N. gonorrhoeae	absent		no	TN							
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	S. pyogenes	absent		no	TN							
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	S. agalactiae	absent		no	TN							
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	S. pneumoniae	absent		no	TN							
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	H. influenzae	absent		no	TN							
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	C. difficile	absent		no	TN							
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	C. jejuni	absent		no	TN							
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	B. pertussis	absent		no	TN							
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	M. genitalium	absent		no	TN							
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	C. auris	absent		no	TN							
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	C. albicans	absent		no	TN							
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	A. fumigatus	absent		no	TN							
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	A. baumannii	unknown		no	no truth							
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	Enterobacter	unknown		no	no truth							
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	E. faecium	unknown		no	no truth							
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	K. pneumoniae	unknown		no	no truth							
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	P. aeruginosa	unknown		no	no truth							
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	S. aureus	unknown		no	no truth							
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	L. monocytogenes	unknown		no	no truth							
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	E. coli	unknown		yes	no truth	2277596	8.7928					
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	S. enterica	unknown		no	no truth							
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	E. faecalis	unknown		no	no truth							
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	C. neoformans	unknown		no	no truth							
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	M. tuberculosis	unknown		no	no truth							
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	N. gonorrhoeae	unknown		yes	no truth	1710	0.0235					
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	S. pyogenes	unknown		yes	no truth	7259469	33.4972					
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	S. agalactiae	unknown		no	no truth							
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	S. pneumoniae	unknown		yes	no truth	300277	1.0853					
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	H. influenzae	unknown		no	no truth							
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	C. difficile	unknown		no	no truth							
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	C. jejuni	unknown		no	no truth							
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	B. pertussis	unknown		yes	no truth	10341	0.0623			spiked		
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	M. genitalium	unknown		no	no truth							
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	C. auris	unknown		no	no truth							
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	C. albicans	unknown		no	no truth							
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	A. fumigatus	unknown		no	no truth							
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	A. baumannii	unknown		no	no truth							
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	Enterobacter	unknown		no	no truth							
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	E. faecium	unknown		no	no truth							
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	K. pneumoniae	unknown		no	no truth							
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	P. aeruginosa	unknown		no	no truth							
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	S. aureus	unknown		no	no truth							
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	L. monocytogenes	unknown		no	no truth							
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	E. coli	unknown		no	no truth							
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	S. enterica	unknown		no	no truth							
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	E. faecalis	unknown		no	no truth							
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	C. neoformans	unknown		no	no truth							
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	M. tuberculosis	unknown		no	no truth							
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	N. gonorrhoeae	unknown		yes	no truth						98.0	96.9303
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	S. pyogenes	unknown		yes	no truth						95.76	0.0841
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	S. agalactiae	unknown		no	no truth							
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	S. pneumoniae	unknown		yes	no truth						97.42	1.5959
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	H. influenzae	unknown		yes	no truth						95.23	0.9958
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	C. difficile	unknown		no	no truth							
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	C. jejuni	unknown		no	no truth							
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	B. pertussis	unknown		yes	no truth					spiked	95.66	0.3939
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	M. genitalium	unknown		no	no truth							
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	C. auris	unknown		no	no truth							
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	C. albicans	unknown		no	no truth							
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	A. fumigatus	unknown		no	no truth							

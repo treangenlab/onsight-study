@@ -1,0 +1,16 @@
+pipeline	source	dataset	label	target	expected	labelled_reads	called	result	sylph_ani	sylph_abundance	note	first_call_read	first_call_hours	x86_called	x86_first_call_read
+Dorado + sylph	board	d6331_r9	D6331 R9.4.1	S. enterica	present	10	no	FN							
+onsight	board	zymo_log	D6310 R9.4.1	S. aureus	present	2	no	FN						no	
+onsight	board	zymo_log	D6310 R9.4.1	C. neoformans	present	27	no	FN						no	
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	S. aureus	present	2	no	FN							
+Dorado + sylph	board	zymo_log	D6310 R9.4.1	C. neoformans	present	27	no	FN							
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	E. coli	unknown		yes	no truth				2277596	8.7928		
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	N. gonorrhoeae	unknown		yes	no truth				1710	0.0235		
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	S. pyogenes	unknown		yes	no truth				7259469	33.4972		
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	S. pneumoniae	unknown		yes	no truth				300277	1.0853		
+onsight	board	pathogen_surveillance_r10	Spike R10.4.1	B. pertussis	unknown		yes	no truth			spiked	10341	0.0623		
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	N. gonorrhoeae	unknown		yes	no truth	98.0	96.9303					
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	S. pyogenes	unknown		yes	no truth	95.76	0.0841					
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	S. pneumoniae	unknown		yes	no truth	97.42	1.5959					
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	H. influenzae	unknown		yes	no truth	95.23	0.9958					
+Dorado + sylph	board	pathogen_surveillance_r10	Spike R10.4.1	B. pertussis	unknown		yes	no truth	95.66	0.3939	spiked				

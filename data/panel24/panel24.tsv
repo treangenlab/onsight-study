@@ -1,0 +1,52 @@
+set	build	short	name	input	target	neg_cap	target_cap	lineages_of	lineages	report_as	panel	mock_label	reference_genome	lineage_representative
+Acinetobacter_baumannii	Acinetobacter_baumannii_vs_genus	Acinetobacter_baumannii	A. baumannii	Acinetobacter_baumannii_vs_genus		50	1000			Acinetobacter baumannii	B		GCF_009035845.1	
+Enterobacter_asburiae	Enterobacter_asburiae_vs_family	Enterobacter_asburiae	Enterobacter	Enterobacter_vs_family	Enterobacter asburiae	10	1000			Enterobacter	B (Enterobacter)		GCA_007035805.1	
+Enterobacter_bugandensis	Enterobacter_bugandensis_vs_family	Enterobacter_bugandensis	Enterobacter	Enterobacter_vs_family	Enterobacter bugandensis	10	1000			Enterobacter	B (Enterobacter)		GCA_900324475.1	
+Enterobacter_cancerogenus	Enterobacter_cancerogenus_vs_family	Enterobacter_cancerogenus	Enterobacter	Enterobacter_vs_family	Enterobacter cancerogenus	10	1000			Enterobacter	B (Enterobacter)		GCA_019047785.1	
+Enterobacter_chengduensis	Enterobacter_chengduensis_vs_family	Enterobacter_chengduensis	Enterobacter	Enterobacter_vs_family	Enterobacter chengduensis	10	1000			Enterobacter	B (Enterobacter)		GCA_001984825.2	
+Enterobacter_chuandaensis	Enterobacter_chuandaensis_vs_family	Enterobacter_chuandaensis	Enterobacter	Enterobacter_vs_family	Enterobacter chuandaensis	10	1000			Enterobacter	B (Enterobacter)		GCA_039718975.1	
+Enterobacter_cloacae	Enterobacter_cloacae_vs_family	Enterobacter_cloacae	Enterobacter	Enterobacter_vs_family	Enterobacter cloacae	50	1000			Enterobacter	B (Enterobacter)		GCA_905331265.2	
+Enterobacter_cloacae_X0	Enterobacter_cloacae_vs_family_other_lineage0	Enterobacter_cloacae	Enterobacter					Enterobacter_cloacae_vs_family	other	Enterobacter	B (Enterobacter, lineage set)		GCA_905331265.2	GCA_054381675.1 (27 assemblies)
+Enterobacter_dykesii	Enterobacter_dykesii_vs_family	Enterobacter_dykesii	Enterobacter	Enterobacter_vs_family	Enterobacter dykesii	10	1000			Enterobacter	B (Enterobacter)		GCA_008364625.2	
+Enterobacter_hormaechei	Enterobacter_hormaechei_vs_family	Enterobacter_hormaechei	Enterobacter	Enterobacter_vs_family	Enterobacter hormaechei	10	1000			Enterobacter	B (Enterobacter)		GCA_019048245.1	
+Enterobacter_huaxiensis	Enterobacter_huaxiensis_vs_family	Enterobacter_huaxiensis	Enterobacter	Enterobacter_vs_family	Enterobacter huaxiensis	10	1000			Enterobacter	B (Enterobacter)		GCA_003594935.2	
+Enterobacter_intestinihominis	Enterobacter_intestinihominis_vs_family	Enterobacter_intestinihominis	Enterobacter	Enterobacter_vs_family	Enterobacter intestinihominis	10	1000			Enterobacter	B (Enterobacter)		GCA_048568405.1	
+Enterobacter_kobei	Enterobacter_kobei_vs_family	Enterobacter_kobei	Enterobacter	Enterobacter_vs_family	Enterobacter kobei	10	1000			Enterobacter	B (Enterobacter)		GCA_023023125.1	
+Enterobacter_ludwigii	Enterobacter_ludwigii_vs_family	Enterobacter_ludwigii	Enterobacter	Enterobacter_vs_family	Enterobacter ludwigii	10	1000			Enterobacter	B (Enterobacter)		GCA_001750725.1	
+Enterobacter_mori	Enterobacter_mori_vs_family	Enterobacter_mori	Enterobacter	Enterobacter_vs_family	Enterobacter mori	10	1000			Enterobacter	B (Enterobacter)		GCA_022014715.1	
+Enterobacter_oligotrophicus	Enterobacter_oligotrophicus_vs_family	Enterobacter_oligotrophicus	Enterobacter	Enterobacter_vs_family	Enterobacter oligotrophicus	10	1000			Enterobacter	B (Enterobacter)		GCA_009176645.1	
+Enterobacter_pasteurii	Enterobacter_pasteurii_vs_family	Enterobacter_pasteurii	Enterobacter	Enterobacter_vs_family	Enterobacter pasteurii	10	1000			Enterobacter	B (Enterobacter)		GCA_014930725.1	
+Enterobacter_pseudoroggenkampii	Enterobacter_pseudoroggenkampii_vs_family	Enterobacter_pseudoroggenkampii	Enterobacter	Enterobacter_vs_family	Enterobacter pseudoroggenkampii	10	1000			Enterobacter	B (Enterobacter)		GCA_030406165.1	
+Enterobacter_quasihormaechei	Enterobacter_quasihormaechei_vs_family	Enterobacter_quasihormaechei	Enterobacter	Enterobacter_vs_family	Enterobacter quasihormaechei	10	1000			Enterobacter	B (Enterobacter)		GCA_004331385.1	
+Enterobacter_quasiroggenkampii	Enterobacter_quasiroggenkampii_vs_family	Enterobacter_quasiroggenkampii	Enterobacter	Enterobacter_vs_family	Enterobacter quasiroggenkampii	10	1000			Enterobacter	B (Enterobacter)		GCA_043972695.1	
+Enterobacter_roggenkampii	Enterobacter_roggenkampii_vs_family	Enterobacter_roggenkampii	Enterobacter	Enterobacter_vs_family	Enterobacter roggenkampii	10	1000			Enterobacter	B (Enterobacter)		GCA_001729805.1	
+Enterobacter_rongchengensis	Enterobacter_rongchengensis_vs_family	Enterobacter_rongchengensis	Enterobacter	Enterobacter_vs_family	Enterobacter rongchengensis	10	1000			Enterobacter	B (Enterobacter)		GCA_034008275.1	
+Enterobacter_sichuanensis	Enterobacter_sichuanensis_vs_family	Enterobacter_sichuanensis	Enterobacter	Enterobacter_vs_family	Enterobacter sichuanensis	10	1000			Enterobacter	B (Enterobacter)		GCA_009036245.1	
+Enterobacter_soli	Enterobacter_soli_vs_family	Enterobacter_soli	Enterobacter	Enterobacter_vs_family	Enterobacter soli	10	1000			Enterobacter	B (Enterobacter)		GCA_000224675.1	
+Enterobacter_vonholyi	Enterobacter_vonholyi_vs_family	Enterobacter_vonholyi	Enterobacter	Enterobacter_vs_family	Enterobacter vonholyi	10	1000			Enterobacter	B (Enterobacter)		GCA_040834095.1	
+Enterobacter_wuhouensis	Enterobacter_wuhouensis_vs_family	Enterobacter_wuhouensis	Enterobacter	Enterobacter_vs_family	Enterobacter wuhouensis	10	1000			Enterobacter	B (Enterobacter)		GCA_035835995.1	
+Enterococcus_faecium	Enterococcus_faecium_vs_genus	Enterococcus_faecium	E. faecium	Enterococcus_faecium_vs_genus		50	1000			Enterococcus faecium	B		GCF_009734005.1	
+Klebsiella_pneumoniae	Klebsiella_pneumoniae_vs_genus	Klebsiella_pneumoniae	K. pneumoniae	Klebsiella_pneumoniae_vs_genus		50	1000			Klebsiella pneumoniae	B		GCF_000240185.1	
+Pseudomonas_aeruginosa	Pseudomonas_aeruginosa_vs_genus	Pseudomonas_aeruginosa	P. aeruginosa	Pseudomonas_aeruginosa_vs_genus		10	1000			Pseudomonas aeruginosa	B		GCF_000006765.1	
+Staphylococcus_aureus	Staphylococcus_aureus_vs_genus	Staphylococcus_aureus	S. aureus	Staphylococcus_aureus_vs_genus		50	1000			Staphylococcus aureus	B		GCF_000013425.1	
+Listeria_monocytogenes	Listeria_monocytogenes_vs_genus	Listeria_monocytogenes	L. monocytogenes	Listeria_monocytogenes_vs_genus		50	1000			Listeria monocytogenes	extra (comparison)		GCA_000196035.1	
+Listeria_monocytogenes_X0	Listeria_monocytogenes_vs_genus_other_lineage0	Listeria_monocytogenes	L. monocytogenes					Listeria_monocytogenes_vs_genus	other	Listeria monocytogenes	extra (comparison, lineage set)		GCA_000196035.1	GCA_002443325.1 (415 assemblies)
+Listeria_monocytogenes_X1	Listeria_monocytogenes_vs_genus_other_lineage1	Listeria_monocytogenes	L. monocytogenes					Listeria_monocytogenes_vs_genus	other	Listeria monocytogenes	extra (comparison, lineage set)		GCA_000196035.1	GCA_002445545.1 (9 assemblies)
+Escherichia_coli	Escherichia_coli_vs_genus	Escherichia_coli	E. coli	Escherichia_coli_vs_genus		50	1000			Escherichia coli	A	D6331 5 strains; D6322	GCF_000005845.2;GCF_000008865.2	
+Salmonella_enterica	Salmonella_enterica_vs_genus	Salmonella_enterica	S. enterica	Salmonella_enterica_vs_genus		50	1000			Salmonella enterica	A		GCF_000006945.2	
+Enterococcus_faecalis	Enterococcus_faecalis_vs_genus	Enterococcus_faecalis	E. faecalis	Enterococcus_faecalis_vs_genus		50	1000			Enterococcus faecalis	A		GCF_000393015.1	
+Cryptococcus_neoformans	Cryptococcus_neoformans_vs_genus	Cryptococcus_neoformans	C. neoformans	Cryptococcus_neoformans_vs_genus						Cryptococcus neoformans	extra (comparison)		GCA_000149245.3	
+Clostridioides_difficile	Clostridioides_difficile_vs_family	Clostridioides_difficile	C. difficile	Clostridioides_difficile_vs_family			1000			Clostridioides difficile	A		GCA_018885085.1	
+Candida_albicans	Candida_albicans_vs_genus	Candida_albicans	C. albicans	Candida_albicans_vs_genus						Candida albicans	A		GCA_000182965.3	
+Mycobacterium_tuberculosis	Mycobacterium_tuberculosis_vs_genus	Mycobacterium_tuberculosis	M. tuberculosis	Mycobacterium_tuberculosis_vs_genus		50	1000			Mycobacterium tuberculosis complex	panel24		GCA_000195955.2	
+Neisseria_gonorrhoeae	Neisseria_gonorrhoeae_vs_genus	Neisseria_gonorrhoeae	N. gonorrhoeae	Neisseria_gonorrhoeae_vs_genus		50	1000			Neisseria gonorrhoeae	panel24		GCA_013030075.1	
+Streptococcus_pyogenes	Streptococcus_pyogenes_vs_genus	Streptococcus_pyogenes	S. pyogenes	Streptococcus_pyogenes_vs_genus		50	1000			Streptococcus pyogenes	panel24		GCA_900475035.1	
+Streptococcus_agalactiae	Streptococcus_agalactiae_vs_genus	Streptococcus_agalactiae	S. agalactiae	Streptococcus_agalactiae_vs_genus		50	1000			Streptococcus agalactiae	panel24		GCA_949788565.1	
+Streptococcus_pneumoniae	Streptococcus_pneumoniae_vs_genus	Streptococcus_pneumoniae	S. pneumoniae	Streptococcus_pneumoniae_vs_genus		50	1000			Streptococcus pneumoniae	panel24		GCA_001457635.1	
+Haemophilus_influenzae	Haemophilus_influenzae_vs_genus	Haemophilus_influenzae	H. influenzae	Haemophilus_influenzae_vs_genus	Haemophilus influenzae,Haemophilus aegyptius	50	1000			Haemophilus influenzae	panel24		GCA_020736045.1	
+Haemophilus_influenzae_X0	Haemophilus_influenzae_vs_genus_other_lineage0	Haemophilus_influenzae	H. influenzae					Haemophilus_influenzae_vs_genus	other	Haemophilus influenzae	panel24 (lineage set)		GCA_020736045.1	GCA_002991135.1 (27 assemblies)
+Campylobacter_jejuni	Campylobacter_jejuni_vs_genus	Campylobacter_jejuni	C. jejuni	Campylobacter_jejuni_vs_genus		50	1000			Campylobacter jejuni	panel24		GCA_000009085.1	
+Bordetella_pertussis	Bordetella_pertussis_vs_genus	Bordetella_pertussis	B. pertussis	Bordetella_pertussis_vs_genus		50	1000			Bordetella pertussis	panel24		GCA_004008975.1	
+Mycoplasmoides_genitalium	Mycoplasmoides_genitalium_vs_genus	Mycoplasmoides_genitalium	M. genitalium	Mycoplasmoides_genitalium_vs_genus		50	1000			Mycoplasmoides genitalium	panel24		GCA_040556925.1	
+Candidozyma_auris	Candidozyma_auris_vs_genus	Candidozyma_auris	C. auris	Candidozyma_auris_vs_genus		50	1000			Candidozyma auris	panel24		GCA_003013715.2	
+Aspergillus_fumigatus	Aspergillus_fumigatus_vs_genus	Aspergillus_fumigatus	A. fumigatus	Aspergillus_fumigatus_vs_genus		10	1000			Aspergillus fumigatus	panel24		GCA_000002655.1	

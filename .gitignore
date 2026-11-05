@@ -1,0 +1,4 @@
+# Working notes, copy records and the release plan
+internal/
+__pycache__/
+.ipynb_checkpoints/

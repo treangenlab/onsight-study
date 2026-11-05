@@ -1,0 +1,10 @@
+dataset	group	pore	sample_rate_khz	kit	reads	signal_gsamples	run_hours	targets_present	targets_absent	first_read_set	first_gb	first_n50_kb	basecalls_records	basecalls_gb	basecalls_n50_kb
+tier1_sim_sample1_r9	Simulated R9.4.1	R9.4.1	4		100000	9.03	1.415	8	16	error-free	1.0	13.3	100001	0.95	12.7
+tier1_sim_sample2_r9	Simulated R9.4.1	R9.4.1	4		100000	9.01	1.449	8	16	error-free	1.0	13.3	100000	0.95	12.6
+tier1_sim_sample3_r9	Simulated R9.4.1	R9.4.1	4		100000	9.04	1.482	8	16	error-free	1.0	13.4	100000	0.95	12.7
+tier1_sim_sample1_r10	Simulated R10.4.1	R10.4.1	5		100000	12.97	1.654	8	16	error-free	1.0	13.4	100000	0.96	12.8
+tier1_sim_sample2_r10	Simulated R10.4.1	R10.4.1	5		100000	12.94	1.623	8	16	error-free	1.0	13.3	100001	0.96	12.8
+tier1_sim_sample3_r10	Simulated R10.4.1	R10.4.1	5		100000	12.95	1.613	8	16	error-free	1.0	13.4	100002	0.96	12.8
+tier3_d6331_control_run	D6331	R9.4.1	4	SQK-LSK109	106955	4.9	0.994	4	20	source FASTQ	0.46	13.6	107059	0.45	13.5
+tier2_d6322_whole_run	D6322	R9.4.1	4	SQK-LSK109	802603	133.26	48.0	6	18	source FASTQ	12.65	24.6	802892	12.61	24.5
+tier4_zymo_log	Log	R9.4.1	4	SQK-LSK109	3667480	180.16	46.75	7	17	source FASTQ	16.03	5.3	3671625	16.27	5.3

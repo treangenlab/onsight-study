@@ -1,0 +1,14 @@
+short	species	role	entry	accession	strain	source	level	release	tier	held_out	found_in	nearest_level_ani	nearest_level_genome	nearest_listed_ani	nearest_listed_genome	nearest_listed_role	sequences	length	ani_to_target	target_compared
+E_faecium	Enterococcus faecium	target	E. faecium	GCF_054816285.2	LTVRE-01	refseq	Complete Genome	2026-09-17	1	yes	-	99.19	GCF_030719015.1	99.45	GCA_055486095.1	target	8	3113722	-	-
+S_aureus	Staphylococcus aureus	target	S. aureus	GCF_988325505.1		refseq	Complete Genome	2026-10-02	1	yes	-	98.03	GCF_025560805.1	99.96	GCA_900040165.1	target	2	2984463	-	-
+K_pneumoniae	Klebsiella pneumoniae	target	K. pneumoniae	GCF_062039283.1	34537H	refseq	Complete Genome	2026-10-14	1	yes	-	99.23	GCF_030291155.1	99.18	GCA_024357225.1	target	2	5212410	-	-
+A_baumannii	Acinetobacter baumannii	target	A. baumannii	GCF_062016257.1	KT-A230	refseq	Complete Genome	2026-10-05	1	yes	-	99.59	GCF_019903215.1	99.67	GCA_045056165.1	target	3	4186249	-	-
+P_aeruginosa	Pseudomonas aeruginosa	target	P. aeruginosa	GCF_062036702.1	RKPA1	refseq	Complete Genome	2026-10-13	1	yes	-	99.39	GCF_036233735.1	99.79	GCA_022552115.1	target	1	6436975	-	-
+E_hormaechei	Enterobacter hormaechei	target	Enterobacter	GCA_050907695.2	2025CK-00641	genbank	Complete Genome	2025-11-14	1	yes	-	98.9	GCF_015238615.1	99.43	GCA_048656665.1	target	5	5185047	-	-
+E_cloacae	Enterobacter cloacae	target	Enterobacter	GCF_059815285.1	ENT_18_full	refseq	Complete Genome	2026-08-05	3	no	list:lists/Enterobacter_vs_family/targets.txt	98.86	GCF_040834085.1	99.6	GCA_034861225.1	target	3	5474600	-	-
+E_kobei	Enterobacter kobei	target	Enterobacter	GCF_988228775.1	AF117-113-WCA	refseq	Complete Genome	2026-09-04	3	no	list:lists/Enterobacter_vs_family/targets.txt;list:rule_S_check/lists/S/Enterobacter_kobei_vs_family/targets.txt;list:rule_S_check2/lists/S/Enterobacter_kobei_vs_family/targets.txt	99.77	GCF_022559745.1	99.56	GCA_023153895.1	target	6	4976946	-	-
+S_epidermidis	Staphylococcus epidermidis	near_neighbor	S. aureus	GCF_062019564.1	CLIMB6	refseq	Complete Genome	2026-10-06	1	yes	-	99.48	GCF_006094375.1	-	-	-	1	2679023	< 80	-
+E_coli	Escherichia coli	near_neighbor	Enterobacter	GCF_062046570.1	KEC1	refseq	Complete Genome	2026-10-19	1	yes	-	98.25	GCF_003856675.1	-	-	-	5	5542135	< 80	-
+B_difficilis	Bacteroides difficilis	background	-	GCA_048319815.1	17-4	GenBank	-	-	-	-	-	-	-	-	-	-	1	5603341	-	-
+F_prausnitzii	Faecalibacterium prausnitzii	background	-	-	Zymo D6331	Zymo	-	-	-	-	-	-	-	-	-	-	1	2913920	-	-
+E_faecalis	Enterococcus faecalis	near_neighbor	E. faecium	GCF_062042784.1	OP-FW6-F3	refseq	Complete Genome	2026-10-16	1	yes	-	98.66	GCF_025958825.1	-	-	-	6	3043710	< 80	-
